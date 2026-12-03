@@ -2,64 +2,9 @@
   "setup_id": "tab1_bottom_reversal",
   "title": "\u26a1 Setup 1: Bottom Reversal Pro",
   "subtitle": "Early institutional reversal, liquidity sweeps, accumulation base, and bullish structure shift.",
-  "last_updated": "2026-12-02T18:09:56.237674+05:30",
-  "last_session_date": "2026-12-02",
-  "session_date_display": "02-Dec-2026",
-  "qualifying_count": 1,
-  "signals": [
-    {
-      "symbol": "DCMSHRIRAM",
-      "name": "DCM Shriram Ltd.",
-      "sector": "Diversified",
-      "cmp": 902.45,
-      "change_pct": 1.64,
-      "score": 77,
-      "grade": "B",
-      "score_display": "77 (B)",
-      "institutional_score": 77,
-      "rvol": 2.12,
-      "setup_tags": [
-        "Established Decline",
-        "Deceleration",
-        "Tight Base (<8%)",
-        "Demand Absorption",
-        "CHoCH Confirmed",
-        "Volume Absorption",
-        "R:R 5.24:1"
-      ],
-      "status": "CHoCH CONFIRMED",
-      "timestamp": "2026-12-02",
-      "score_breakdown": {
-        "exhaustion": 12.0,
-        "base": 20.0,
-        "sweep": 0.0,
-        "structure": 20.0,
-        "volume": 15.0,
-        "regime_and_rr": 10.0
-      },
-      "delivery_pct": 39.5,
-      "delivery_qty": 28745.0,
-      "avg_deliv_10d": 48.5,
-      "avg_deliv_vol_10d": 15504.0,
-      "delivery_spike_pct": -18.6,
-      "whale_absorption_flag": false,
-      "smart_money_status": "Standard Flow",
-      "s1": 865.0,
-      "s2": 852.02,
-      "s3": 809.42,
-      "r1": 923.5,
-      "r2": 1148.83,
-      "r3": 1314.19,
-      "proximity": {
-        "near_ema20": true,
-        "near_ema50": false,
-        "near_s1": false,
-        "near_r1": false,
-        "dist_ema20_pct": 0.84,
-        "dist_ema50_pct": -2.65,
-        "dist_s1_pct": 4.33,
-        "dist_r1_pct": -2.28
-      }
-    }
-  ]
+  "last_updated": "2026-12-03T17:58:24.003135+05:30",
+  "last_session_date": "2026-12-03",
+  "session_date_display": "03-Dec-2026",
+  "qualifying_count": 0,
+  "signals": []
 }
