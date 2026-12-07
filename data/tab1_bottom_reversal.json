@@ -2,9 +2,66 @@
   "setup_id": "tab1_bottom_reversal",
   "title": "\u26a1 Setup 1: Bottom Reversal Pro",
   "subtitle": "Early institutional reversal, liquidity sweeps, accumulation base, and bullish structure shift.",
-  "last_updated": "2026-12-04T18:04:18.038214+05:30",
-  "last_session_date": "2026-12-04",
-  "session_date_display": "04-Dec-2026",
-  "qualifying_count": 0,
-  "signals": []
+  "last_updated": "2026-12-07T17:38:35.935108+05:30",
+  "last_session_date": "2026-12-07",
+  "session_date_display": "07-Dec-2026",
+  "qualifying_count": 1,
+  "signals": [
+    {
+      "symbol": "HSCL",
+      "name": "Himadri Speciality Chemical Ltd.",
+      "sector": "Chemicals",
+      "cmp": 564.0,
+      "change_pct": 4.53,
+      "score": 84,
+      "grade": "A",
+      "score_display": "84 (A)",
+      "institutional_score": 84,
+      "rvol": 3.48,
+      "setup_tags": [
+        "Established Decline",
+        "Deceleration",
+        "Accumulation Base",
+        "Demand Absorption",
+        "Liquidity Sweep",
+        "Prominent Lower Wick",
+        "MSS Coiling",
+        "Volume Absorption",
+        "R:R 2.73:1"
+      ],
+      "status": "MSS COILING",
+      "timestamp": "2026-12-07",
+      "score_breakdown": {
+        "exhaustion": 12.0,
+        "base": 15.0,
+        "sweep": 20.0,
+        "structure": 12.0,
+        "volume": 15.0,
+        "regime_and_rr": 10.0
+      },
+      "delivery_pct": 25.0,
+      "delivery_qty": 795146.0,
+      "avg_deliv_10d": 42.2,
+      "avg_deliv_vol_10d": 409278.0,
+      "delivery_spike_pct": -40.8,
+      "whale_absorption_flag": false,
+      "smart_money_status": "Standard Flow",
+      "s1": 533.1,
+      "s2": 525.1,
+      "s3": 484.15,
+      "r1": 586.45,
+      "r2": 692.8,
+      "r3": 819.5,
+      "proximity": {
+        "near_ema20": false,
+        "near_ema50": false,
+        "near_s1": false,
+        "near_r1": false,
+        "dist_ema20_pct": 1.94,
+        "dist_ema50_pct": -3.19,
+        "dist_s1_pct": 5.8,
+        "dist_r1_pct": -3.83
+      }
+    }
+  ]
 }
