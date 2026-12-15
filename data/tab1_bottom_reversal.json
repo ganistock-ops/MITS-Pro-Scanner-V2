@@ -2,9 +2,64 @@
   "setup_id": "tab1_bottom_reversal",
   "title": "\u26a1 Setup 1: Bottom Reversal Pro",
   "subtitle": "Early institutional reversal, liquidity sweeps, accumulation base, and bullish structure shift.",
-  "last_updated": "2026-12-14T17:56:59.658777+05:30",
-  "last_session_date": "2026-12-14",
-  "session_date_display": "14-Dec-2026",
-  "qualifying_count": 0,
-  "signals": []
+  "last_updated": "2026-12-15T17:53:46.138817+05:30",
+  "last_session_date": "2026-12-15",
+  "session_date_display": "15-Dec-2026",
+  "qualifying_count": 1,
+  "signals": [
+    {
+      "symbol": "ATUL",
+      "name": "Atul Ltd.",
+      "sector": "Chemicals",
+      "cmp": 4995.5,
+      "change_pct": -0.37,
+      "score": 72,
+      "grade": "B",
+      "score_display": "72 (B)",
+      "institutional_score": 72,
+      "rvol": 1.73,
+      "setup_tags": [
+        "Established Decline",
+        "Deceleration",
+        "Tight Base (<8%)",
+        "Liquidity Sweep",
+        "Prominent Lower Wick",
+        "Volume Absorption",
+        "R:R 4.18:1"
+      ],
+      "status": "MSS COILING",
+      "timestamp": "2026-12-15",
+      "score_breakdown": {
+        "exhaustion": 12.0,
+        "base": 15.0,
+        "sweep": 20.0,
+        "structure": 0.0,
+        "volume": 15.0,
+        "regime_and_rr": 10.0
+      },
+      "delivery_pct": 56.8,
+      "delivery_qty": 32072.0,
+      "avg_deliv_10d": 62.1,
+      "avg_deliv_vol_10d": 28103.0,
+      "delivery_spike_pct": -8.5,
+      "whale_absorption_flag": true,
+      "smart_money_status": "High Institutional Absorption",
+      "s1": 4916.0,
+      "s2": 4842.26,
+      "s3": 4600.15,
+      "r1": 5190.0,
+      "r2": 6302.5,
+      "r3": 7144.77,
+      "proximity": {
+        "near_ema20": false,
+        "near_ema50": false,
+        "near_s1": false,
+        "near_r1": false,
+        "dist_ema20_pct": -1.77,
+        "dist_ema50_pct": -6.7,
+        "dist_s1_pct": 1.62,
+        "dist_r1_pct": -3.75
+      }
+    }
+  ]
 }
