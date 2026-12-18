@@ -1,22 +1,22 @@
 {
-  "scan_timestamp": "2026-12-17T17:33:46.325703+05:30",
+  "scan_timestamp": "2026-12-18T17:40:41.807434+05:30",
   "market_status": "CLOSED",
-  "last_session_date": "2026-12-17",
-  "session_date_display": "17-Dec-2026",
+  "last_session_date": "2026-12-18",
+  "session_date_display": "18-Dec-2026",
   "indices": {
     "NIFTY_50": {
       "name": "NIFTY 50",
-      "price": 25660.25,
-      "change": -6.45,
-      "change_pct": -0.03,
+      "price": 25728.55,
+      "change": 68.3,
+      "change_pct": 0.27,
       "trend": "BULLISH ACCUMULATION",
       "above_ema20": true,
-      "ema_20": 25600.64
+      "ema_20": 25612.82
     },
     "BANKNIFTY": {
       "name": "BANK NIFTY",
-      "price": 63579.75,
-      "change": 328.8,
+      "price": 63909.6,
+      "change": 329.85,
       "change_pct": 0.52,
       "trend": "BULLISH"
     },
@@ -29,519 +29,519 @@
     }
   },
   "market_breadth": {
-    "advances": 246,
-    "declines": 250,
-    "unchanged": 4,
-    "ratio": "0.98:1",
-    "institutional_bias": "DEFENSIVE / SELECTIVE ACCUMULATION",
-    "bias_color": "amber",
+    "advances": 282,
+    "declines": 217,
+    "unchanged": 1,
+    "ratio": "1.3:1",
+    "institutional_bias": "STRONG ACCUMULATION",
+    "bias_color": "gold",
     "total_scanned": 500,
-    "high_momentum_count": 115,
-    "pro_alerts_count": 67
+    "high_momentum_count": 148,
+    "pro_alerts_count": 70
   },
   "sector_matrix": [
     {
       "sector": "Healthcare",
-      "performance": "+1.33%",
+      "performance": "+1.40%",
       "bias": "STRONG_ACCUMULATION"
     },
     {
       "sector": "Banking & Fin",
-      "performance": "-0.09%",
-      "bias": "CONSOLIDATING"
-    },
-    {
-      "sector": "IT & Tech",
-      "performance": "+0.32%",
+      "performance": "+0.54%",
       "bias": "SELECTIVE_ACCUMULATION"
     },
     {
+      "sector": "IT & Tech",
+      "performance": "-0.07%",
+      "bias": "CONSOLIDATING"
+    },
+    {
       "sector": "Metals & Mining",
-      "performance": "+0.08%",
+      "performance": "+0.77%",
       "bias": "SELECTIVE_ACCUMULATION"
     },
     {
       "sector": "Auto & Mobility",
-      "performance": "-0.45%",
-      "bias": "CONSOLIDATING"
+      "performance": "+0.04%",
+      "bias": "SELECTIVE_ACCUMULATION"
     }
   ],
   "sector_rotation": {
-    "updated_at": "2026-12-17T12:04:12.758556",
-    "session_date": "2026-12-17",
-    "session_date_display": "17-Dec-2026",
+    "updated_at": "2026-12-18T12:11:13.606149",
+    "session_date": "2026-12-18",
+    "session_date_display": "18-Dec-2026",
     "sectors_analyzed": 20,
     "top_inflows": [
       {
-        "sector": "Healthcare",
-        "display_name": "Healthcare & Pharma",
-        "avg_change_pct": 1.32,
-        "flow_score": 1.28,
-        "delivery_turnover_cr": 3162.6,
-        "delivery_spike_pct": -3.5,
-        "avg_delivery_pct": 49.4,
-        "bias": "MILD_INFLOW",
-        "bias_display": "Selective Inflow",
-        "stocks_count": 48,
-        "advances": 37,
-        "declines": 11,
-        "leaders": [
-          "ZYDUSLIFE",
-          "GLENMARK"
-        ]
-      },
-      {
-        "sector": "Textiles",
-        "display_name": "Textiles",
-        "avg_change_pct": 1.39,
-        "flow_score": 1.28,
-        "delivery_turnover_cr": 109.4,
-        "delivery_spike_pct": -7.9,
-        "avg_delivery_pct": 37.1,
-        "bias": "MILD_INFLOW",
-        "bias_display": "Selective Inflow",
-        "stocks_count": 5,
-        "advances": 4,
-        "declines": 1,
-        "leaders": [
-          "TRIDENT",
-          "WELSPUNLIV"
-        ]
-      },
-      {
-        "sector": "Media Entertainment & Publication",
-        "display_name": "Media",
-        "avg_change_pct": 1.02,
-        "flow_score": 1.22,
-        "delivery_turnover_cr": 129.6,
-        "delivery_spike_pct": 20.1,
-        "avg_delivery_pct": 29.0,
-        "bias": "ACCUMULATION",
-        "bias_display": "Whale Accumulation",
-        "stocks_count": 5,
-        "advances": 3,
-        "declines": 2,
-        "leaders": [
-          "SAREGAMA",
-          "PVRINOX"
-        ]
-      }
-    ],
-    "top_outflows": [
-      {
-        "sector": "Diversified",
-        "display_name": "Diversified",
-        "avg_change_pct": -0.68,
-        "flow_score": -0.59,
-        "delivery_turnover_cr": 13.2,
-        "delivery_spike_pct": -12.7,
-        "avg_delivery_pct": 51.2,
-        "bias": "MILD_OUTFLOW",
-        "bias_display": "Selective Outflow",
-        "stocks_count": 3,
-        "advances": 1,
-        "declines": 2,
-        "leaders": [
-          "3MINDIA",
-          "DCMSHRIRAM"
-        ]
-      },
-      {
-        "sector": "Construction Materials",
-        "display_name": "Cement & Materials",
-        "avg_change_pct": -0.72,
-        "flow_score": -0.52,
-        "delivery_turnover_cr": 275.0,
-        "delivery_spike_pct": -27.2,
-        "avg_delivery_pct": 50.6,
-        "bias": "MILD_OUTFLOW",
-        "bias_display": "Selective Outflow",
-        "stocks_count": 11,
-        "advances": 2,
-        "declines": 9,
-        "leaders": [
-          "JSWCEMENT",
-          "ULTRACEMCO"
-        ]
-      },
-      {
-        "sector": "Information Technology",
-        "display_name": "IT & Tech",
-        "avg_change_pct": -0.64,
-        "flow_score": -0.49,
-        "delivery_turnover_cr": 2358.3,
-        "delivery_spike_pct": -23.5,
-        "avg_delivery_pct": 44.6,
-        "bias": "MILD_OUTFLOW",
-        "bias_display": "Selective Outflow",
-        "stocks_count": 27,
-        "advances": 6,
-        "declines": 20,
-        "leaders": [
-          "TATAELXSI",
-          "KPITTECH"
-        ]
-      }
-    ],
-    "all_sectors": [
-      {
-        "sector": "Healthcare",
-        "display_name": "Healthcare & Pharma",
-        "avg_change_pct": 1.32,
-        "flow_score": 1.28,
-        "delivery_turnover_cr": 3162.6,
-        "delivery_spike_pct": -3.5,
-        "avg_delivery_pct": 49.4,
-        "bias": "MILD_INFLOW",
-        "bias_display": "Selective Inflow",
-        "stocks_count": 48,
-        "advances": 37,
-        "declines": 11,
-        "leaders": [
-          "ZYDUSLIFE",
-          "GLENMARK"
-        ]
-      },
-      {
-        "sector": "Textiles",
-        "display_name": "Textiles",
-        "avg_change_pct": 1.39,
-        "flow_score": 1.28,
-        "delivery_turnover_cr": 109.4,
-        "delivery_spike_pct": -7.9,
-        "avg_delivery_pct": 37.1,
-        "bias": "MILD_INFLOW",
-        "bias_display": "Selective Inflow",
-        "stocks_count": 5,
-        "advances": 4,
-        "declines": 1,
-        "leaders": [
-          "TRIDENT",
-          "WELSPUNLIV"
-        ]
-      },
-      {
-        "sector": "Media Entertainment & Publication",
-        "display_name": "Media",
-        "avg_change_pct": 1.02,
-        "flow_score": 1.22,
-        "delivery_turnover_cr": 129.6,
-        "delivery_spike_pct": 20.1,
-        "avg_delivery_pct": 29.0,
-        "bias": "ACCUMULATION",
-        "bias_display": "Whale Accumulation",
-        "stocks_count": 5,
-        "advances": 3,
-        "declines": 2,
-        "leaders": [
-          "SAREGAMA",
-          "PVRINOX"
-        ]
-      },
-      {
-        "sector": "Capital Goods",
-        "display_name": "Capital Goods",
-        "avg_change_pct": 0.73,
-        "flow_score": 0.86,
-        "delivery_turnover_cr": 4000.2,
-        "delivery_spike_pct": 17.2,
-        "avg_delivery_pct": 40.1,
-        "bias": "ACCUMULATION",
-        "bias_display": "Whale Accumulation",
-        "stocks_count": 63,
-        "advances": 38,
-        "declines": 25,
-        "leaders": [
-          "APARINDS",
-          "SYRMA"
-        ]
-      },
-      {
         "sector": "Consumer Services",
         "display_name": "Consumer Services",
-        "avg_change_pct": 0.66,
-        "flow_score": 0.8,
-        "delivery_turnover_cr": 2446.1,
-        "delivery_spike_pct": 20.5,
-        "avg_delivery_pct": 47.9,
+        "avg_change_pct": 1.12,
+        "flow_score": 3.45,
+        "delivery_turnover_cr": 6563.0,
+        "delivery_spike_pct": 208.4,
+        "avg_delivery_pct": 50.2,
         "bias": "ACCUMULATION",
         "bias_display": "Whale Accumulation",
         "stocks_count": 29,
-        "advances": 16,
+        "advances": 20,
+        "declines": 9,
+        "leaders": [
+          "URBANCO",
+          "ABFRL"
+        ]
+      },
+      {
+        "sector": "Healthcare",
+        "display_name": "Healthcare & Pharma",
+        "avg_change_pct": 1.4,
+        "flow_score": 2.32,
+        "delivery_turnover_cr": 5548.2,
+        "delivery_spike_pct": 65.7,
+        "avg_delivery_pct": 53.1,
+        "bias": "ACCUMULATION",
+        "bias_display": "Whale Accumulation",
+        "stocks_count": 48,
+        "advances": 35,
         "declines": 13,
         "leaders": [
-          "BLS",
-          "VMM"
-        ]
-      },
-      {
-        "sector": "Construction",
-        "display_name": "Construction",
-        "avg_change_pct": 0.66,
-        "flow_score": 0.6,
-        "delivery_turnover_cr": 546.7,
-        "delivery_spike_pct": -9.8,
-        "avg_delivery_pct": 39.3,
-        "bias": "MILD_INFLOW",
-        "bias_display": "Selective Inflow",
-        "stocks_count": 13,
-        "advances": 8,
-        "declines": 4,
-        "leaders": [
-          "IRCON",
-          "KPIL"
-        ]
-      },
-      {
-        "sector": "Oil Gas & Consumable Fuels",
-        "display_name": "Oil & Gas",
-        "avg_change_pct": 0.65,
-        "flow_score": 0.48,
-        "delivery_turnover_cr": 1425.4,
-        "delivery_spike_pct": -25.4,
-        "avg_delivery_pct": 44.6,
-        "bias": "MILD_INFLOW",
-        "bias_display": "Selective Inflow",
-        "stocks_count": 17,
-        "advances": 11,
-        "declines": 6,
-        "leaders": [
-          "AEGISLOG",
-          "PETRONET"
-        ]
-      },
-      {
-        "sector": "Chemicals",
-        "display_name": "Chemicals",
-        "avg_change_pct": 0.49,
-        "flow_score": 0.32,
-        "delivery_turnover_cr": 521.9,
-        "delivery_spike_pct": -34.8,
-        "avg_delivery_pct": 45.7,
-        "bias": "MILD_INFLOW",
-        "bias_display": "Selective Inflow",
-        "stocks_count": 26,
-        "advances": 14,
-        "declines": 12,
-        "leaders": [
-          "SUMICHEM",
-          "CLEAN"
-        ]
-      },
-      {
-        "sector": "Realty",
-        "display_name": "Realty",
-        "avg_change_pct": 0.27,
-        "flow_score": 0.25,
-        "delivery_turnover_cr": 378.6,
-        "delivery_spike_pct": -6.6,
-        "avg_delivery_pct": 42.7,
-        "bias": "MILD_INFLOW",
-        "bias_display": "Selective Inflow",
-        "stocks_count": 11,
-        "advances": 6,
-        "declines": 5,
-        "leaders": [
-          "SIGNATURE",
-          "ABREL"
+          "POLYMED",
+          "NATCOPHARM"
         ]
       },
       {
         "sector": "Metals & Mining",
         "display_name": "Metals & Mining",
-        "avg_change_pct": 0.08,
-        "flow_score": 0.06,
-        "delivery_turnover_cr": 1086.8,
-        "delivery_spike_pct": -17.1,
-        "avg_delivery_pct": 44.6,
-        "bias": "MILD_INFLOW",
-        "bias_display": "Selective Inflow",
+        "avg_change_pct": 0.77,
+        "flow_score": 1.43,
+        "delivery_turnover_cr": 2461.2,
+        "delivery_spike_pct": 85.0,
+        "avg_delivery_pct": 55.6,
+        "bias": "ACCUMULATION",
+        "bias_display": "Whale Accumulation",
         "stocks_count": 18,
-        "advances": 6,
-        "declines": 12,
-        "leaders": [
-          "GMDCLTD",
-          "SARDAEN"
-        ]
-      },
-      {
-        "sector": "Financial Services",
-        "display_name": "Banking & Fin",
-        "avg_change_pct": -0.1,
-        "flow_score": -0.09,
-        "delivery_turnover_cr": 8664.9,
-        "delivery_spike_pct": -14.0,
-        "avg_delivery_pct": 47.4,
-        "bias": "MILD_OUTFLOW",
-        "bias_display": "Selective Outflow",
-        "stocks_count": 100,
-        "advances": 46,
-        "declines": 53,
-        "leaders": [
-          "ANANDRATHI",
-          "CRISIL"
-        ]
-      },
-      {
-        "sector": "Services",
-        "display_name": "Services",
-        "avg_change_pct": -0.17,
-        "flow_score": -0.09,
-        "delivery_turnover_cr": 611.0,
-        "delivery_spike_pct": -47.8,
-        "avg_delivery_pct": 45.9,
-        "bias": "MILD_OUTFLOW",
-        "bias_display": "Selective Outflow",
-        "stocks_count": 14,
-        "advances": 6,
-        "declines": 8,
-        "leaders": [
-          "IGIL",
-          "JSWINFRA"
-        ]
-      },
-      {
-        "sector": "Fast Moving Consumer Goods",
-        "display_name": "FMCG",
-        "avg_change_pct": -0.08,
-        "flow_score": -0.1,
-        "delivery_turnover_cr": 1638.6,
-        "delivery_spike_pct": 19.9,
-        "avg_delivery_pct": 47.3,
-        "bias": "MILD_OUTFLOW",
-        "bias_display": "Selective Outflow",
-        "stocks_count": 28,
         "advances": 11,
-        "declines": 17,
+        "declines": 7,
         "leaders": [
-          "HONASA",
-          "VBL"
+          "JSL",
+          "NATIONALUM"
         ]
-      },
+      }
+    ],
+    "top_outflows": [
       {
-        "sector": "Power",
-        "display_name": "Power & Energy",
-        "avg_change_pct": -0.26,
-        "flow_score": -0.13,
-        "delivery_turnover_cr": 723.2,
-        "delivery_spike_pct": -74.5,
-        "avg_delivery_pct": 47.6,
-        "bias": "MILD_OUTFLOW",
-        "bias_display": "Selective Outflow",
-        "stocks_count": 17,
-        "advances": 9,
+        "sector": "Realty",
+        "display_name": "Realty",
+        "avg_change_pct": -1.47,
+        "flow_score": -3.47,
+        "delivery_turnover_cr": 942.3,
+        "delivery_spike_pct": 136.4,
+        "avg_delivery_pct": 48.9,
+        "bias": "DISTRIBUTION",
+        "bias_display": "Whale Distribution",
+        "stocks_count": 11,
+        "advances": 3,
         "declines": 8,
         "leaders": [
-          "CESC",
-          "POWERGRID"
-        ]
-      },
-      {
-        "sector": "Consumer Durables",
-        "display_name": "Consumer Durables",
-        "avg_change_pct": -0.36,
-        "flow_score": -0.31,
-        "delivery_turnover_cr": 831.1,
-        "delivery_spike_pct": -15.7,
-        "avg_delivery_pct": 44.2,
-        "bias": "MILD_OUTFLOW",
-        "bias_display": "Selective Outflow",
-        "stocks_count": 16,
-        "advances": 7,
-        "declines": 9,
-        "leaders": [
-          "CROMPTON",
-          "BLUESTARCO"
-        ]
-      },
-      {
-        "sector": "Automobile and Auto Components",
-        "display_name": "Auto & Mobility",
-        "avg_change_pct": -0.45,
-        "flow_score": -0.35,
-        "delivery_turnover_cr": 2258.1,
-        "delivery_spike_pct": -22.5,
-        "avg_delivery_pct": 46.5,
-        "bias": "MILD_OUTFLOW",
-        "bias_display": "Selective Outflow",
-        "stocks_count": 38,
-        "advances": 13,
-        "declines": 25,
-        "leaders": [
-          "ATHERENERG",
-          "SONACOMS"
+          "SOBHA",
+          "ANANTRAJ"
         ]
       },
       {
         "sector": "Telecommunication",
         "display_name": "Telecom",
-        "avg_change_pct": -0.58,
-        "flow_score": -0.48,
-        "delivery_turnover_cr": 767.9,
-        "delivery_spike_pct": -17.8,
-        "avg_delivery_pct": 42.4,
-        "bias": "MILD_OUTFLOW",
-        "bias_display": "Selective Outflow",
+        "avg_change_pct": -0.91,
+        "flow_score": -2.54,
+        "delivery_turnover_cr": 2573.2,
+        "delivery_spike_pct": 178.4,
+        "avg_delivery_pct": 47.3,
+        "bias": "DISTRIBUTION",
+        "bias_display": "Whale Distribution",
         "stocks_count": 10,
-        "advances": 2,
-        "declines": 8,
-        "leaders": [
-          "RAILTEL",
-          "BHARTIARTL"
-        ]
-      },
-      {
-        "sector": "Information Technology",
-        "display_name": "IT & Tech",
-        "avg_change_pct": -0.64,
-        "flow_score": -0.49,
-        "delivery_turnover_cr": 2358.3,
-        "delivery_spike_pct": -23.5,
-        "avg_delivery_pct": 44.6,
-        "bias": "MILD_OUTFLOW",
-        "bias_display": "Selective Outflow",
-        "stocks_count": 27,
-        "advances": 6,
-        "declines": 20,
-        "leaders": [
-          "TATAELXSI",
-          "KPITTECH"
-        ]
-      },
-      {
-        "sector": "Construction Materials",
-        "display_name": "Cement & Materials",
-        "avg_change_pct": -0.72,
-        "flow_score": -0.52,
-        "delivery_turnover_cr": 275.0,
-        "delivery_spike_pct": -27.2,
-        "avg_delivery_pct": 50.6,
-        "bias": "MILD_OUTFLOW",
-        "bias_display": "Selective Outflow",
-        "stocks_count": 11,
-        "advances": 2,
+        "advances": 1,
         "declines": 9,
         "leaders": [
-          "JSWCEMENT",
-          "ULTRACEMCO"
+          "HFCL",
+          "ITI"
         ]
       },
       {
         "sector": "Diversified",
         "display_name": "Diversified",
-        "avg_change_pct": -0.68,
-        "flow_score": -0.59,
-        "delivery_turnover_cr": 13.2,
-        "delivery_spike_pct": -12.7,
-        "avg_delivery_pct": 51.2,
-        "bias": "MILD_OUTFLOW",
-        "bias_display": "Selective Outflow",
+        "avg_change_pct": -0.97,
+        "flow_score": -1.24,
+        "delivery_turnover_cr": 20.4,
+        "delivery_spike_pct": 27.6,
+        "avg_delivery_pct": 51.8,
+        "bias": "DISTRIBUTION",
+        "bias_display": "Whale Distribution",
         "stocks_count": 3,
         "advances": 1,
         "declines": 2,
         "leaders": [
           "3MINDIA",
-          "DCMSHRIRAM"
+          "GODREJIND"
+        ]
+      }
+    ],
+    "all_sectors": [
+      {
+        "sector": "Consumer Services",
+        "display_name": "Consumer Services",
+        "avg_change_pct": 1.12,
+        "flow_score": 3.45,
+        "delivery_turnover_cr": 6563.0,
+        "delivery_spike_pct": 208.4,
+        "avg_delivery_pct": 50.2,
+        "bias": "ACCUMULATION",
+        "bias_display": "Whale Accumulation",
+        "stocks_count": 29,
+        "advances": 20,
+        "declines": 9,
+        "leaders": [
+          "URBANCO",
+          "ABFRL"
+        ]
+      },
+      {
+        "sector": "Healthcare",
+        "display_name": "Healthcare & Pharma",
+        "avg_change_pct": 1.4,
+        "flow_score": 2.32,
+        "delivery_turnover_cr": 5548.2,
+        "delivery_spike_pct": 65.7,
+        "avg_delivery_pct": 53.1,
+        "bias": "ACCUMULATION",
+        "bias_display": "Whale Accumulation",
+        "stocks_count": 48,
+        "advances": 35,
+        "declines": 13,
+        "leaders": [
+          "POLYMED",
+          "NATCOPHARM"
+        ]
+      },
+      {
+        "sector": "Metals & Mining",
+        "display_name": "Metals & Mining",
+        "avg_change_pct": 0.77,
+        "flow_score": 1.43,
+        "delivery_turnover_cr": 2461.2,
+        "delivery_spike_pct": 85.0,
+        "avg_delivery_pct": 55.6,
+        "bias": "ACCUMULATION",
+        "bias_display": "Whale Accumulation",
+        "stocks_count": 18,
+        "advances": 11,
+        "declines": 7,
+        "leaders": [
+          "JSL",
+          "NATIONALUM"
+        ]
+      },
+      {
+        "sector": "Financial Services",
+        "display_name": "Banking & Fin",
+        "avg_change_pct": 0.57,
+        "flow_score": 1.19,
+        "delivery_turnover_cr": 20207.6,
+        "delivery_spike_pct": 107.5,
+        "avg_delivery_pct": 51.7,
+        "bias": "ACCUMULATION",
+        "bias_display": "Whale Accumulation",
+        "stocks_count": 100,
+        "advances": 69,
+        "declines": 31,
+        "leaders": [
+          "BSE",
+          "CUB"
+        ]
+      },
+      {
+        "sector": "Construction",
+        "display_name": "Construction",
+        "avg_change_pct": 0.93,
+        "flow_score": 1.1,
+        "delivery_turnover_cr": 750.1,
+        "delivery_spike_pct": 18.7,
+        "avg_delivery_pct": 39.0,
+        "bias": "ACCUMULATION",
+        "bias_display": "Whale Accumulation",
+        "stocks_count": 13,
+        "advances": 8,
+        "declines": 5,
+        "leaders": [
+          "CEMPRO",
+          "IRB"
+        ]
+      },
+      {
+        "sector": "Oil Gas & Consumable Fuels",
+        "display_name": "Oil & Gas",
+        "avg_change_pct": 0.89,
+        "flow_score": 1.02,
+        "delivery_turnover_cr": 2143.8,
+        "delivery_spike_pct": 14.7,
+        "avg_delivery_pct": 54.4,
+        "bias": "ACCUMULATION",
+        "bias_display": "Whale Accumulation",
+        "stocks_count": 17,
+        "advances": 15,
+        "declines": 2,
+        "leaders": [
+          "AEGISLOG",
+          "OIL"
+        ]
+      },
+      {
+        "sector": "Consumer Durables",
+        "display_name": "Consumer Durables",
+        "avg_change_pct": 0.52,
+        "flow_score": 0.69,
+        "delivery_turnover_cr": 1281.5,
+        "delivery_spike_pct": 31.4,
+        "avg_delivery_pct": 49.2,
+        "bias": "ACCUMULATION",
+        "bias_display": "Whale Accumulation",
+        "stocks_count": 16,
+        "advances": 9,
+        "declines": 7,
+        "leaders": [
+          "CROMPTON",
+          "KALYANKJIL"
+        ]
+      },
+      {
+        "sector": "Chemicals",
+        "display_name": "Chemicals",
+        "avg_change_pct": 0.63,
+        "flow_score": 0.67,
+        "delivery_turnover_cr": 828.9,
+        "delivery_spike_pct": 6.7,
+        "avg_delivery_pct": 46.9,
+        "bias": "MILD_INFLOW",
+        "bias_display": "Selective Inflow",
+        "stocks_count": 26,
+        "advances": 20,
+        "declines": 6,
+        "leaders": [
+          "FACT",
+          "SUMICHEM"
+        ]
+      },
+      {
+        "sector": "Information Technology",
+        "display_name": "IT & Tech",
+        "avg_change_pct": 0.3,
+        "flow_score": 0.32,
+        "delivery_turnover_cr": 3278.8,
+        "delivery_spike_pct": 5.4,
+        "avg_delivery_pct": 48.4,
+        "bias": "MILD_INFLOW",
+        "bias_display": "Selective Inflow",
+        "stocks_count": 27,
+        "advances": 14,
+        "declines": 13,
+        "leaders": [
+          "PERSISTENT",
+          "COFORGE"
+        ]
+      },
+      {
+        "sector": "Power",
+        "display_name": "Power & Energy",
+        "avg_change_pct": 0.47,
+        "flow_score": 0.23,
+        "delivery_turnover_cr": 1181.2,
+        "delivery_spike_pct": -58.2,
+        "avg_delivery_pct": 48.7,
+        "bias": "MILD_INFLOW",
+        "bias_display": "Selective Inflow",
+        "stocks_count": 17,
+        "advances": 9,
+        "declines": 8,
+        "leaders": [
+          "NLCINDIA",
+          "TORNTPOWER"
+        ]
+      },
+      {
+        "sector": "Fast Moving Consumer Goods",
+        "display_name": "FMCG",
+        "avg_change_pct": 0.09,
+        "flow_score": 0.14,
+        "delivery_turnover_cr": 2267.2,
+        "delivery_spike_pct": 63.8,
+        "avg_delivery_pct": 52.4,
+        "bias": "MILD_INFLOW",
+        "bias_display": "Selective Inflow",
+        "stocks_count": 28,
+        "advances": 14,
+        "declines": 14,
+        "leaders": [
+          "DOMS",
+          "HONASA"
+        ]
+      },
+      {
+        "sector": "Automobile and Auto Components",
+        "display_name": "Auto & Mobility",
+        "avg_change_pct": 0.04,
+        "flow_score": 0.04,
+        "delivery_turnover_cr": 3361.5,
+        "delivery_spike_pct": 16.1,
+        "avg_delivery_pct": 52.5,
+        "bias": "MILD_INFLOW",
+        "bias_display": "Selective Inflow",
+        "stocks_count": 38,
+        "advances": 20,
+        "declines": 17,
+        "leaders": [
+          "MINDACORP",
+          "BALKRISIND"
+        ]
+      },
+      {
+        "sector": "Construction Materials",
+        "display_name": "Cement & Materials",
+        "avg_change_pct": -0.16,
+        "flow_score": -0.24,
+        "delivery_turnover_cr": 532.5,
+        "delivery_spike_pct": 48.0,
+        "avg_delivery_pct": 55.5,
+        "bias": "MILD_OUTFLOW",
+        "bias_display": "Selective Outflow",
+        "stocks_count": 11,
+        "advances": 6,
+        "declines": 5,
+        "leaders": [
+          "NUVOCO",
+          "INDIACEM"
+        ]
+      },
+      {
+        "sector": "Media Entertainment & Publication",
+        "display_name": "Media",
+        "avg_change_pct": -0.2,
+        "flow_score": -0.24,
+        "delivery_turnover_cr": 131.1,
+        "delivery_spike_pct": 22.9,
+        "avg_delivery_pct": 39.4,
+        "bias": "MILD_OUTFLOW",
+        "bias_display": "Selective Outflow",
+        "stocks_count": 5,
+        "advances": 1,
+        "declines": 4,
+        "leaders": [
+          "PFOCUS",
+          "SUNTV"
+        ]
+      },
+      {
+        "sector": "Services",
+        "display_name": "Services",
+        "avg_change_pct": -0.2,
+        "flow_score": -0.25,
+        "delivery_turnover_cr": 1444.8,
+        "delivery_spike_pct": 22.9,
+        "avg_delivery_pct": 53.5,
+        "bias": "MILD_OUTFLOW",
+        "bias_display": "Selective Outflow",
+        "stocks_count": 14,
+        "advances": 5,
+        "declines": 9,
+        "leaders": [
+          "ECLERX",
+          "JSWINFRA"
+        ]
+      },
+      {
+        "sector": "Capital Goods",
+        "display_name": "Capital Goods",
+        "avg_change_pct": -0.23,
+        "flow_score": -0.32,
+        "delivery_turnover_cr": 4780.2,
+        "delivery_spike_pct": 38.3,
+        "avg_delivery_pct": 45.5,
+        "bias": "MILD_OUTFLOW",
+        "bias_display": "Selective Outflow",
+        "stocks_count": 63,
+        "advances": 20,
+        "declines": 43,
+        "leaders": [
+          "GRAPHITE",
+          "WELCORP"
+        ]
+      },
+      {
+        "sector": "Textiles",
+        "display_name": "Textiles",
+        "avg_change_pct": -0.7,
+        "flow_score": -0.43,
+        "delivery_turnover_cr": 72.1,
+        "delivery_spike_pct": -38.3,
+        "avg_delivery_pct": 45.7,
+        "bias": "MILD_OUTFLOW",
+        "bias_display": "Selective Outflow",
+        "stocks_count": 5,
+        "advances": 1,
+        "declines": 4,
+        "leaders": [
+          "KPRMILL",
+          "WELSPUNLIV"
+        ]
+      },
+      {
+        "sector": "Diversified",
+        "display_name": "Diversified",
+        "avg_change_pct": -0.97,
+        "flow_score": -1.24,
+        "delivery_turnover_cr": 20.4,
+        "delivery_spike_pct": 27.6,
+        "avg_delivery_pct": 51.8,
+        "bias": "DISTRIBUTION",
+        "bias_display": "Whale Distribution",
+        "stocks_count": 3,
+        "advances": 1,
+        "declines": 2,
+        "leaders": [
+          "3MINDIA",
+          "GODREJIND"
+        ]
+      },
+      {
+        "sector": "Telecommunication",
+        "display_name": "Telecom",
+        "avg_change_pct": -0.91,
+        "flow_score": -2.54,
+        "delivery_turnover_cr": 2573.2,
+        "delivery_spike_pct": 178.4,
+        "avg_delivery_pct": 47.3,
+        "bias": "DISTRIBUTION",
+        "bias_display": "Whale Distribution",
+        "stocks_count": 10,
+        "advances": 1,
+        "declines": 9,
+        "leaders": [
+          "HFCL",
+          "ITI"
+        ]
+      },
+      {
+        "sector": "Realty",
+        "display_name": "Realty",
+        "avg_change_pct": -1.47,
+        "flow_score": -3.47,
+        "delivery_turnover_cr": 942.3,
+        "delivery_spike_pct": 136.4,
+        "avg_delivery_pct": 48.9,
+        "bias": "DISTRIBUTION",
+        "bias_display": "Whale Distribution",
+        "stocks_count": 11,
+        "advances": 3,
+        "declines": 8,
+        "leaders": [
+          "SOBHA",
+          "ANANTRAJ"
         ]
       }
     ]
