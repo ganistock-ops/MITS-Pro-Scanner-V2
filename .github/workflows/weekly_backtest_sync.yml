@@ -61,10 +61,33 @@ jobs:
           fi
 
       - name: Commit and Push Updated Backtest Dataset
+        env:
+          TARGET_BRANCH: ${{ github.ref_name }}
+          TARGET_REF: ${{ github.ref }}
         run: |
+          set -euo pipefail
+          if [ -z "$TARGET_BRANCH" ]; then
+            echo "ERROR: TARGET_BRANCH is empty; aborting push."
+            exit 1
+          fi
+          CURRENT_BRANCH=$(git branch --show-current)
+          if [ "$CURRENT_BRANCH" != "$TARGET_BRANCH" ]; then
+            echo "ERROR: Checked-out branch '$CURRENT_BRANCH' does not match TARGET_BRANCH '$TARGET_BRANCH'; aborting."
+            exit 1
+          fi
+          if [ "$TARGET_BRANCH" = "main" ] && [ "$TARGET_REF" != "refs/heads/main" ]; then
+            echo "ERROR: Refusing to push to 'main' from ref '$TARGET_REF'."
+            exit 1
+          fi
+          echo "Target branch verified: $TARGET_BRANCH (ref: $TARGET_REF)"
           git config --local user.email "action@github.com"
           git config --local user.name "GitHub Action"
           git add data/strategy_backtest_data.json
-          git diff-index --quiet HEAD || git commit -m "chore(backtest): auto-update weekly forward performance data [skip ci]"
-          git pull --rebase origin main
-          git push origin main
+          if git diff --staged --quiet; then
+            echo "No changes detected in data/strategy_backtest_data.json; skipping commit and push."
+          else
+            git commit -m "chore(backtest): auto-update weekly forward performance data [skip ci]"
+            git pull --rebase origin "$TARGET_BRANCH"
+            git push origin "HEAD:refs/heads/${TARGET_BRANCH}"
+            echo "Pushed updated backtest dataset strictly to branch '$TARGET_BRANCH'."
+          fi
