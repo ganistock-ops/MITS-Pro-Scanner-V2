@@ -1,13 +1,13 @@
 {
   "scan_date": "2026-12-22",
-  "generated_at": "2026-12-22T17:52:04.701201+05:30",
+  "generated_at": "2026-12-22T18:08:30.591974+05:30",
   "total_sectors": 20,
   "macro_summary": {
     "leading_sectors_count": 1,
     "improving_sectors_count": 0,
     "neutral_sectors_count": 1,
-    "weakening_sectors_count": 9,
-    "lagging_sectors_count": 9,
+    "weakening_sectors_count": 8,
+    "lagging_sectors_count": 10,
     "strongest_sector": "Healthcare & Pharma",
     "weakest_sector": "Diversified",
     "market_breadth": {
@@ -23,14 +23,14 @@
     "benchmark": {
       "symbol": "^NSEI",
       "name": "NIFTY 50",
-      "cmp": 25562.55,
-      "return_1d": -0.65,
-      "return_5d": -1.42,
-      "return_20d": -0.92
+      "cmp": 25465.2,
+      "return_1d": -0.38,
+      "return_5d": -1.68,
+      "return_20d": 0.46
     },
     "top_inflows": [
       "Media & Ent",
-      "Textiles",
+      "Cement & Materials",
       "Telecom"
     ],
     "top_outflows": [
@@ -62,14 +62,14 @@
         "return_1d": 0.14,
         "return_5d": 0.71,
         "return_20d": 6.33,
-        "rs_1d": 0.79,
-        "rs_5d": 2.13,
-        "rs_20d": 7.25,
-        "delivery_weighted_return_1d": 1.37,
-        "total_turnover_cr": 7082.57,
-        "delivery_turnover_cr": 2993.23,
-        "avg_delivery_pct": 49.3,
-        "delivery_spike_pct": -13.9,
+        "rs_1d": 0.52,
+        "rs_5d": 2.39,
+        "rs_20d": 5.87,
+        "delivery_weighted_return_1d": 1.36,
+        "total_turnover_cr": 7082.52,
+        "delivery_turnover_cr": 3010.32,
+        "avg_delivery_pct": 49.4,
+        "delivery_spike_pct": -13.7,
         "flow_bias": "NEUTRAL",
         "flow_bias_display": "Neutral Flow"
       },
@@ -84,7 +84,7 @@
           "delivery_spike_pct": -6.6,
           "above_20_ema": true,
           "above_50_ema": true,
-          "rs_20d": 28.2
+          "rs_20d": 26.82
         },
         {
           "symbol": "GLENMARK",
@@ -96,7 +96,7 @@
           "delivery_spike_pct": 5.5,
           "above_20_ema": true,
           "above_50_ema": true,
-          "rs_20d": 26.28
+          "rs_20d": 24.9
         },
         {
           "symbol": "COHANCE",
@@ -108,7 +108,7 @@
           "delivery_spike_pct": 15.2,
           "above_20_ema": true,
           "above_50_ema": true,
-          "rs_20d": 22.12
+          "rs_20d": 20.74
         },
         {
           "symbol": "LAURUSLABS",
@@ -120,7 +120,7 @@
           "delivery_spike_pct": -41.5,
           "above_20_ema": true,
           "above_50_ema": true,
-          "rs_20d": 21.56
+          "rs_20d": 20.18
         },
         {
           "symbol": "BIOCON",
@@ -132,7 +132,7 @@
           "delivery_spike_pct": 10.1,
           "above_20_ema": true,
           "above_50_ema": true,
-          "rs_20d": 22.09
+          "rs_20d": 20.71
         }
       ],
       "laggards": [
@@ -146,7 +146,7 @@
           "delivery_spike_pct": -0.7,
           "above_20_ema": false,
           "above_50_ema": false,
-          "rs_20d": -4.15
+          "rs_20d": -5.53
         },
         {
           "symbol": "BLUEJET",
@@ -158,7 +158,7 @@
           "delivery_spike_pct": -13.4,
           "above_20_ema": false,
           "above_50_ema": false,
-          "rs_20d": -4.82
+          "rs_20d": -6.2
         },
         {
           "symbol": "ONESOURCE",
@@ -170,7 +170,7 @@
           "delivery_spike_pct": -7.3,
           "above_20_ema": false,
           "above_50_ema": false,
-          "rs_20d": -16.95
+          "rs_20d": -18.33
         }
       ],
       "rank": 1
@@ -197,9 +197,9 @@
         "return_1d": 1.15,
         "return_5d": -0.12,
         "return_20d": -1.44,
-        "rs_1d": 1.8,
-        "rs_5d": 1.3,
-        "rs_20d": -0.52,
+        "rs_1d": 1.53,
+        "rs_5d": 1.56,
+        "rs_20d": -1.9,
         "delivery_weighted_return_1d": 1.25,
         "total_turnover_cr": 4011.01,
         "delivery_turnover_cr": 941.56,
@@ -219,7 +219,7 @@
           "delivery_spike_pct": 5.7,
           "above_20_ema": true,
           "above_50_ema": true,
-          "rs_20d": 11.05
+          "rs_20d": 9.67
         },
         {
           "symbol": "FSL",
@@ -231,7 +231,7 @@
           "delivery_spike_pct": -3.9,
           "above_20_ema": true,
           "above_50_ema": true,
-          "rs_20d": 8.43
+          "rs_20d": 7.05
         },
         {
           "symbol": "ECLERX",
@@ -243,7 +243,7 @@
           "delivery_spike_pct": -0.4,
           "above_20_ema": true,
           "above_50_ema": false,
-          "rs_20d": 7.15
+          "rs_20d": 5.77
         },
         {
           "symbol": "GESHIP",
@@ -255,7 +255,7 @@
           "delivery_spike_pct": 14.1,
           "above_20_ema": false,
           "above_50_ema": true,
-          "rs_20d": 3.91
+          "rs_20d": 2.53
         },
         {
           "symbol": "REDINGTON",
@@ -267,7 +267,7 @@
           "delivery_spike_pct": -25.1,
           "above_20_ema": true,
           "above_50_ema": false,
-          "rs_20d": -2.17
+          "rs_20d": -3.55
         }
       ],
       "laggards": [
@@ -281,7 +281,7 @@
           "delivery_spike_pct": -19.2,
           "above_20_ema": false,
           "above_50_ema": false,
-          "rs_20d": -4.35
+          "rs_20d": -5.73
         },
         {
           "symbol": "JSWINFRA",
@@ -293,7 +293,7 @@
           "delivery_spike_pct": 14.4,
           "above_20_ema": false,
           "above_50_ema": false,
-          "rs_20d": -7.32
+          "rs_20d": -8.7
         },
         {
           "symbol": "GMRAIRPORT",
@@ -305,7 +305,7 @@
           "delivery_spike_pct": -8.2,
           "above_20_ema": false,
           "above_50_ema": false,
-          "rs_20d": -10.58
+          "rs_20d": -11.96
         }
       ],
       "rank": 2
@@ -313,12 +313,12 @@
     {
       "sector": "Consumer Services",
       "display_name": "Consumer Services",
-      "total_score": 43.0,
+      "total_score": 42.0,
       "grade": "Weakening",
       "status": "WEAKENING",
       "quadrant": "Weakening",
       "pillar_scores": {
-        "rs_score": 19.0,
+        "rs_score": 18.0,
         "breadth_score": 13.0,
         "flow_score": 11.0
       },
@@ -332,14 +332,14 @@
         "return_1d": -1.54,
         "return_5d": -1.0,
         "return_20d": 1.85,
-        "rs_1d": -0.89,
-        "rs_5d": 0.42,
-        "rs_20d": 2.77,
-        "delivery_weighted_return_1d": -1.35,
-        "total_turnover_cr": 4353.68,
-        "delivery_turnover_cr": 2124.93,
-        "avg_delivery_pct": 48.5,
-        "delivery_spike_pct": -20.7,
+        "rs_1d": -1.16,
+        "rs_5d": 0.68,
+        "rs_20d": 1.39,
+        "delivery_weighted_return_1d": -1.29,
+        "total_turnover_cr": 4354.3,
+        "delivery_turnover_cr": 2074.25,
+        "avg_delivery_pct": 48.1,
+        "delivery_spike_pct": -22.6,
         "flow_bias": "OUTFLOW",
         "flow_bias_display": "Capital Outflow"
       },
@@ -354,19 +354,19 @@
           "delivery_spike_pct": -26.1,
           "above_20_ema": true,
           "above_50_ema": true,
-          "rs_20d": 26.78
+          "rs_20d": 25.4
         },
         {
           "symbol": "URBANCO",
           "name": "Urban Company Ltd.",
           "close": 198.58,
           "change_pct": -2.67,
-          "delivery_turnover_cr": 48.47,
-          "delivery_pct": 31.4,
-          "delivery_spike_pct": -10.9,
+          "delivery_turnover_cr": 67.97,
+          "delivery_pct": 33.5,
+          "delivery_spike_pct": -5.9,
           "above_20_ema": true,
           "above_50_ema": true,
-          "rs_20d": 18.65
+          "rs_20d": 17.27
         },
         {
           "symbol": "SWIGGY",
@@ -378,7 +378,7 @@
           "delivery_spike_pct": -3.1,
           "above_20_ema": true,
           "above_50_ema": true,
-          "rs_20d": 17.65
+          "rs_20d": 16.27
         },
         {
           "symbol": "THELEELA",
@@ -390,7 +390,7 @@
           "delivery_spike_pct": 29.9,
           "above_20_ema": true,
           "above_50_ema": true,
-          "rs_20d": 14.4
+          "rs_20d": 13.02
         },
         {
           "symbol": "ETERNAL",
@@ -402,7 +402,7 @@
           "delivery_spike_pct": 28.9,
           "above_20_ema": true,
           "above_50_ema": true,
-          "rs_20d": 10.82
+          "rs_20d": 9.44
         }
       ],
       "laggards": [
@@ -416,7 +416,7 @@
           "delivery_spike_pct": 3.2,
           "above_20_ema": false,
           "above_50_ema": false,
-          "rs_20d": -10.21
+          "rs_20d": -11.59
         },
         {
           "symbol": "ABFRL",
@@ -428,19 +428,19 @@
           "delivery_spike_pct": -8.7,
           "above_20_ema": false,
           "above_50_ema": false,
-          "rs_20d": -10.15
+          "rs_20d": -11.53
         },
         {
           "symbol": "VMM",
           "name": "Vishal Mega Mart Ltd.",
           "close": 82.27,
           "change_pct": -3.52,
-          "delivery_turnover_cr": 119.7,
-          "delivery_pct": 44.3,
-          "delivery_spike_pct": 7.5,
+          "delivery_turnover_cr": 49.52,
+          "delivery_pct": 30.8,
+          "delivery_spike_pct": -24.8,
           "above_20_ema": false,
           "above_50_ema": false,
-          "rs_20d": -12.02
+          "rs_20d": -13.4
         }
       ],
       "rank": 3
@@ -448,12 +448,12 @@
     {
       "sector": "Oil Gas & Consumable Fuels",
       "display_name": "Oil & Gas",
-      "total_score": 42.0,
+      "total_score": 39.0,
       "grade": "Weakening",
       "status": "WEAKENING",
       "quadrant": "Weakening",
       "pillar_scores": {
-        "rs_score": 20.0,
+        "rs_score": 17.0,
         "breadth_score": 13.0,
         "flow_score": 9.0
       },
@@ -467,9 +467,9 @@
         "return_1d": -0.53,
         "return_5d": -0.13,
         "return_20d": -0.89,
-        "rs_1d": 0.12,
-        "rs_5d": 1.29,
-        "rs_20d": 0.03,
+        "rs_1d": -0.15,
+        "rs_5d": 1.55,
+        "rs_20d": -1.35,
         "delivery_weighted_return_1d": -0.26,
         "total_turnover_cr": 2138.09,
         "delivery_turnover_cr": 910.54,
@@ -489,7 +489,7 @@
           "delivery_spike_pct": -4.8,
           "above_20_ema": true,
           "above_50_ema": true,
-          "rs_20d": 28.82
+          "rs_20d": 27.44
         },
         {
           "symbol": "AEGISVOPAK",
@@ -501,7 +501,7 @@
           "delivery_spike_pct": -3.9,
           "above_20_ema": true,
           "above_50_ema": true,
-          "rs_20d": 11.6
+          "rs_20d": 10.22
         },
         {
           "symbol": "PETRONET",
@@ -513,7 +513,7 @@
           "delivery_spike_pct": -16.4,
           "above_20_ema": true,
           "above_50_ema": true,
-          "rs_20d": 4.43
+          "rs_20d": 3.05
         },
         {
           "symbol": "HINDPETRO",
@@ -525,7 +525,7 @@
           "delivery_spike_pct": -3.0,
           "above_20_ema": true,
           "above_50_ema": true,
-          "rs_20d": 2.96
+          "rs_20d": 1.58
         },
         {
           "symbol": "MGL",
@@ -537,7 +537,7 @@
           "delivery_spike_pct": -3.6,
           "above_20_ema": true,
           "above_50_ema": true,
-          "rs_20d": 3.3
+          "rs_20d": 1.92
         }
       ],
       "laggards": [
@@ -551,7 +551,7 @@
           "delivery_spike_pct": 5.9,
           "above_20_ema": false,
           "above_50_ema": false,
-          "rs_20d": -9.73
+          "rs_20d": -11.11
         },
         {
           "symbol": "MRPL",
@@ -563,7 +563,7 @@
           "delivery_spike_pct": -3.8,
           "above_20_ema": false,
           "above_50_ema": false,
-          "rs_20d": -13.96
+          "rs_20d": -15.34
         },
         {
           "symbol": "CHENNPETRO",
@@ -575,145 +575,10 @@
           "delivery_spike_pct": 10.0,
           "above_20_ema": false,
           "above_50_ema": false,
-          "rs_20d": -16.93
+          "rs_20d": -18.31
         }
       ],
       "rank": 4
-    },
-    {
-      "sector": "Construction",
-      "display_name": "Construction",
-      "total_score": 40.0,
-      "grade": "Weakening",
-      "status": "WEAKENING",
-      "quadrant": "Weakening",
-      "pillar_scores": {
-        "rs_score": 15.0,
-        "breadth_score": 13.0,
-        "flow_score": 12.0
-      },
-      "metrics": {
-        "stocks_count": 13,
-        "advances": 6,
-        "declines": 7,
-        "ad_ratio": 0.86,
-        "pct_above_20_ema": 38.5,
-        "pct_above_50_ema": 30.8,
-        "return_1d": -0.55,
-        "return_5d": 0.48,
-        "return_20d": -2.5,
-        "rs_1d": 0.1,
-        "rs_5d": 1.9,
-        "rs_20d": -1.58,
-        "delivery_weighted_return_1d": -0.52,
-        "total_turnover_cr": 1431.85,
-        "delivery_turnover_cr": 647.11,
-        "avg_delivery_pct": 40.2,
-        "delivery_spike_pct": -5.5,
-        "flow_bias": "OUTFLOW",
-        "flow_bias_display": "Capital Outflow"
-      },
-      "leaders": [
-        {
-          "symbol": "ENGINERSIN",
-          "name": "Engineers India Ltd.",
-          "close": 327.7,
-          "change_pct": 0.63,
-          "delivery_turnover_cr": 93.49,
-          "delivery_pct": 23.7,
-          "delivery_spike_pct": -35.5,
-          "above_20_ema": true,
-          "above_50_ema": true,
-          "rs_20d": 10.74
-        },
-        {
-          "symbol": "LT",
-          "name": "Larsen & Toubro Ltd.",
-          "close": 4259.0,
-          "change_pct": -0.72,
-          "delivery_turnover_cr": 422.53,
-          "delivery_pct": 63.8,
-          "delivery_spike_pct": 8.8,
-          "above_20_ema": true,
-          "above_50_ema": true,
-          "rs_20d": 4.8
-        },
-        {
-          "symbol": "TECHNOE",
-          "name": "Techno Electric & Engineering Company Ltd.",
-          "close": 946.05,
-          "change_pct": -2.92,
-          "delivery_turnover_cr": 22.71,
-          "delivery_pct": 47.6,
-          "delivery_spike_pct": -10.4,
-          "above_20_ema": true,
-          "above_50_ema": true,
-          "rs_20d": 4.83
-        },
-        {
-          "symbol": "CEMPRO",
-          "name": "Cemindia Projects Ltd.",
-          "close": 1411.0,
-          "change_pct": 0.86,
-          "delivery_turnover_cr": 14.39,
-          "delivery_pct": 49.1,
-          "delivery_spike_pct": -2.1,
-          "above_20_ema": true,
-          "above_50_ema": true,
-          "rs_20d": -1.01
-        },
-        {
-          "symbol": "KEC",
-          "name": "Kec International Ltd.",
-          "close": 307.5,
-          "change_pct": 0.95,
-          "delivery_turnover_cr": 20.41,
-          "delivery_pct": 31.8,
-          "delivery_spike_pct": 5.8,
-          "above_20_ema": true,
-          "above_50_ema": false,
-          "rs_20d": 5.07
-        }
-      ],
-      "laggards": [
-        {
-          "symbol": "NBCC",
-          "name": "NBCC (India) Ltd.",
-          "close": 71.35,
-          "change_pct": -0.72,
-          "delivery_turnover_cr": 10.39,
-          "delivery_pct": 37.0,
-          "delivery_spike_pct": 4.7,
-          "above_20_ema": false,
-          "above_50_ema": false,
-          "rs_20d": -7.19
-        },
-        {
-          "symbol": "AFCONS",
-          "name": "Afcons Infrastructure Ltd.",
-          "close": 189.95,
-          "change_pct": -3.19,
-          "delivery_turnover_cr": 4.67,
-          "delivery_pct": 37.4,
-          "delivery_spike_pct": 2.6,
-          "above_20_ema": false,
-          "above_50_ema": false,
-          "rs_20d": -12.83
-        },
-        {
-          "symbol": "NCC",
-          "name": "NCC Ltd.",
-          "close": 111.22,
-          "change_pct": -2.94,
-          "delivery_turnover_cr": 11.59,
-          "delivery_pct": 46.2,
-          "delivery_spike_pct": -11.9,
-          "above_20_ema": false,
-          "above_50_ema": false,
-          "rs_20d": -13.05
-        }
-      ],
-      "rank": 5
     },
     {
       "sector": "Power",
@@ -737,9 +602,9 @@
         "return_1d": 0.6,
         "return_5d": -1.3,
         "return_20d": -4.58,
-        "rs_1d": 1.25,
-        "rs_5d": 0.12,
-        "rs_20d": -3.66,
+        "rs_1d": 0.98,
+        "rs_5d": 0.38,
+        "rs_20d": -5.04,
         "delivery_weighted_return_1d": 2.45,
         "total_turnover_cr": 3680.19,
         "delivery_turnover_cr": 1025.19,
@@ -759,7 +624,7 @@
           "delivery_spike_pct": -70.5,
           "above_20_ema": true,
           "above_50_ema": true,
-          "rs_20d": 17.04
+          "rs_20d": 15.66
         },
         {
           "symbol": "NHPC",
@@ -771,7 +636,7 @@
           "delivery_spike_pct": -34.4,
           "above_20_ema": true,
           "above_50_ema": true,
-          "rs_20d": 3.23
+          "rs_20d": 1.85
         },
         {
           "symbol": "POWERGRID",
@@ -783,7 +648,7 @@
           "delivery_spike_pct": -0.6,
           "above_20_ema": true,
           "above_50_ema": true,
-          "rs_20d": 2.28
+          "rs_20d": 0.9
         },
         {
           "symbol": "CESC",
@@ -795,7 +660,7 @@
           "delivery_spike_pct": 1.7,
           "above_20_ema": true,
           "above_50_ema": false,
-          "rs_20d": 3.91
+          "rs_20d": 2.53
         },
         {
           "symbol": "NTPC",
@@ -807,7 +672,7 @@
           "delivery_spike_pct": 6.2,
           "above_20_ema": false,
           "above_50_ema": false,
-          "rs_20d": 1.7
+          "rs_20d": 0.32
         }
       ],
       "laggards": [
@@ -821,7 +686,7 @@
           "delivery_spike_pct": -68.0,
           "above_20_ema": false,
           "above_50_ema": false,
-          "rs_20d": -12.99
+          "rs_20d": -14.37
         },
         {
           "symbol": "JPPOWER",
@@ -833,7 +698,7 @@
           "delivery_spike_pct": -6.4,
           "above_20_ema": false,
           "above_50_ema": false,
-          "rs_20d": -16.07
+          "rs_20d": -17.45
         },
         {
           "symbol": "ADANIGREEN",
@@ -845,7 +710,142 @@
           "delivery_spike_pct": 7.1,
           "above_20_ema": false,
           "above_50_ema": false,
-          "rs_20d": -23.31
+          "rs_20d": -24.69
+        }
+      ],
+      "rank": 5
+    },
+    {
+      "sector": "Construction",
+      "display_name": "Construction",
+      "total_score": 38.0,
+      "grade": "Weakening",
+      "status": "WEAKENING",
+      "quadrant": "Weakening",
+      "pillar_scores": {
+        "rs_score": 13.0,
+        "breadth_score": 13.0,
+        "flow_score": 12.0
+      },
+      "metrics": {
+        "stocks_count": 13,
+        "advances": 6,
+        "declines": 7,
+        "ad_ratio": 0.86,
+        "pct_above_20_ema": 38.5,
+        "pct_above_50_ema": 30.8,
+        "return_1d": -0.55,
+        "return_5d": 0.48,
+        "return_20d": -2.5,
+        "rs_1d": -0.17,
+        "rs_5d": 2.16,
+        "rs_20d": -2.96,
+        "delivery_weighted_return_1d": -0.52,
+        "total_turnover_cr": 1431.85,
+        "delivery_turnover_cr": 647.11,
+        "avg_delivery_pct": 40.2,
+        "delivery_spike_pct": -5.5,
+        "flow_bias": "OUTFLOW",
+        "flow_bias_display": "Capital Outflow"
+      },
+      "leaders": [
+        {
+          "symbol": "ENGINERSIN",
+          "name": "Engineers India Ltd.",
+          "close": 327.7,
+          "change_pct": 0.63,
+          "delivery_turnover_cr": 93.49,
+          "delivery_pct": 23.7,
+          "delivery_spike_pct": -35.5,
+          "above_20_ema": true,
+          "above_50_ema": true,
+          "rs_20d": 9.36
+        },
+        {
+          "symbol": "LT",
+          "name": "Larsen & Toubro Ltd.",
+          "close": 4259.0,
+          "change_pct": -0.72,
+          "delivery_turnover_cr": 422.53,
+          "delivery_pct": 63.8,
+          "delivery_spike_pct": 8.8,
+          "above_20_ema": true,
+          "above_50_ema": true,
+          "rs_20d": 3.42
+        },
+        {
+          "symbol": "TECHNOE",
+          "name": "Techno Electric & Engineering Company Ltd.",
+          "close": 946.05,
+          "change_pct": -2.92,
+          "delivery_turnover_cr": 22.71,
+          "delivery_pct": 47.6,
+          "delivery_spike_pct": -10.4,
+          "above_20_ema": true,
+          "above_50_ema": true,
+          "rs_20d": 3.45
+        },
+        {
+          "symbol": "CEMPRO",
+          "name": "Cemindia Projects Ltd.",
+          "close": 1411.0,
+          "change_pct": 0.86,
+          "delivery_turnover_cr": 14.39,
+          "delivery_pct": 49.1,
+          "delivery_spike_pct": -2.1,
+          "above_20_ema": true,
+          "above_50_ema": true,
+          "rs_20d": -2.39
+        },
+        {
+          "symbol": "KEC",
+          "name": "Kec International Ltd.",
+          "close": 307.5,
+          "change_pct": 0.95,
+          "delivery_turnover_cr": 20.41,
+          "delivery_pct": 31.8,
+          "delivery_spike_pct": 5.8,
+          "above_20_ema": true,
+          "above_50_ema": false,
+          "rs_20d": 3.69
+        }
+      ],
+      "laggards": [
+        {
+          "symbol": "NBCC",
+          "name": "NBCC (India) Ltd.",
+          "close": 71.35,
+          "change_pct": -0.72,
+          "delivery_turnover_cr": 10.39,
+          "delivery_pct": 37.0,
+          "delivery_spike_pct": 4.7,
+          "above_20_ema": false,
+          "above_50_ema": false,
+          "rs_20d": -8.57
+        },
+        {
+          "symbol": "AFCONS",
+          "name": "Afcons Infrastructure Ltd.",
+          "close": 189.95,
+          "change_pct": -3.19,
+          "delivery_turnover_cr": 4.67,
+          "delivery_pct": 37.4,
+          "delivery_spike_pct": 2.6,
+          "above_20_ema": false,
+          "above_50_ema": false,
+          "rs_20d": -14.21
+        },
+        {
+          "symbol": "NCC",
+          "name": "NCC Ltd.",
+          "close": 111.22,
+          "change_pct": -2.94,
+          "delivery_turnover_cr": 11.59,
+          "delivery_pct": 46.2,
+          "delivery_spike_pct": -11.9,
+          "above_20_ema": false,
+          "above_50_ema": false,
+          "rs_20d": -14.43
         }
       ],
       "rank": 6
@@ -872,13 +872,13 @@
         "return_1d": -1.1,
         "return_5d": -1.19,
         "return_20d": 0.91,
-        "rs_1d": -0.45,
-        "rs_5d": 0.23,
-        "rs_20d": 1.83,
-        "delivery_weighted_return_1d": -1.31,
-        "total_turnover_cr": 9097.53,
-        "delivery_turnover_cr": 3352.06,
-        "avg_delivery_pct": 41.8,
+        "rs_1d": -0.72,
+        "rs_5d": 0.49,
+        "rs_20d": 0.45,
+        "delivery_weighted_return_1d": -1.3,
+        "total_turnover_cr": 9098.36,
+        "delivery_turnover_cr": 3338.49,
+        "avg_delivery_pct": 41.3,
         "delivery_spike_pct": -4.0,
         "flow_bias": "OUTFLOW",
         "flow_bias_display": "Capital Outflow"
@@ -894,7 +894,7 @@
           "delivery_spike_pct": 17.4,
           "above_20_ema": true,
           "above_50_ema": true,
-          "rs_20d": 30.51
+          "rs_20d": 29.13
         },
         {
           "symbol": "DATAPATTNS",
@@ -906,7 +906,7 @@
           "delivery_spike_pct": -15.6,
           "above_20_ema": true,
           "above_50_ema": true,
-          "rs_20d": 25.65
+          "rs_20d": 24.27
         },
         {
           "symbol": "BEML",
@@ -918,7 +918,7 @@
           "delivery_spike_pct": -53.2,
           "above_20_ema": true,
           "above_50_ema": true,
-          "rs_20d": 22.57
+          "rs_20d": 21.19
         },
         {
           "symbol": "HAL",
@@ -930,19 +930,19 @@
           "delivery_spike_pct": -14.3,
           "above_20_ema": true,
           "above_50_ema": true,
-          "rs_20d": 21.21
+          "rs_20d": 19.83
         },
         {
           "symbol": "ZENTEC",
           "name": "Zen Technologies Ltd.",
           "close": 1947.9,
           "change_pct": 1.63,
-          "delivery_turnover_cr": 45.39,
-          "delivery_pct": 30.4,
-          "delivery_spike_pct": 10.5,
+          "delivery_turnover_cr": 46.26,
+          "delivery_pct": 20.0,
+          "delivery_spike_pct": -26.4,
           "above_20_ema": true,
           "above_50_ema": true,
-          "rs_20d": 15.87
+          "rs_20d": 14.49
         }
       ],
       "laggards": [
@@ -956,7 +956,7 @@
           "delivery_spike_pct": 14.0,
           "above_20_ema": false,
           "above_50_ema": false,
-          "rs_20d": -12.71
+          "rs_20d": -14.09
         },
         {
           "symbol": "SUZLON",
@@ -968,19 +968,19 @@
           "delivery_spike_pct": -1.0,
           "above_20_ema": false,
           "above_50_ema": false,
-          "rs_20d": -12.58
+          "rs_20d": -13.96
         },
         {
           "symbol": "WAAREEENER",
           "name": "Waaree Energies Ltd.",
           "close": 1923.5,
           "change_pct": -3.82,
-          "delivery_turnover_cr": 222.67,
-          "delivery_pct": 27.0,
-          "delivery_spike_pct": -19.9,
+          "delivery_turnover_cr": 218.62,
+          "delivery_pct": 27.1,
+          "delivery_spike_pct": -21.3,
           "above_20_ema": false,
           "above_50_ema": false,
-          "rs_20d": -18.6
+          "rs_20d": -19.98
         }
       ],
       "rank": 7
@@ -1007,14 +1007,14 @@
         "return_1d": -1.1,
         "return_5d": -3.09,
         "return_20d": 1.28,
-        "rs_1d": -0.45,
-        "rs_5d": -1.67,
-        "rs_20d": 2.2,
-        "delivery_weighted_return_1d": -0.99,
-        "total_turnover_cr": 6028.06,
-        "delivery_turnover_cr": 2139.55,
-        "avg_delivery_pct": 46.5,
-        "delivery_spike_pct": -22.7,
+        "rs_1d": -0.72,
+        "rs_5d": -1.41,
+        "rs_20d": 0.82,
+        "delivery_weighted_return_1d": -0.94,
+        "total_turnover_cr": 6028.02,
+        "delivery_turnover_cr": 2263.37,
+        "avg_delivery_pct": 46.9,
+        "delivery_spike_pct": -18.6,
         "flow_bias": "OUTFLOW",
         "flow_bias_display": "Capital Outflow"
       },
@@ -1029,7 +1029,7 @@
           "delivery_spike_pct": -7.7,
           "above_20_ema": true,
           "above_50_ema": true,
-          "rs_20d": 31.88
+          "rs_20d": 30.5
         },
         {
           "symbol": "RKFORGE",
@@ -1041,7 +1041,7 @@
           "delivery_spike_pct": 1.7,
           "above_20_ema": true,
           "above_50_ema": true,
-          "rs_20d": 18.64
+          "rs_20d": 17.26
         },
         {
           "symbol": "ENDURANCE",
@@ -1053,7 +1053,7 @@
           "delivery_spike_pct": -3.7,
           "above_20_ema": true,
           "above_50_ema": true,
-          "rs_20d": 15.13
+          "rs_20d": 13.75
         },
         {
           "symbol": "CRAFTSMAN",
@@ -1065,7 +1065,7 @@
           "delivery_spike_pct": 21.2,
           "above_20_ema": true,
           "above_50_ema": true,
-          "rs_20d": 13.98
+          "rs_20d": 12.6
         },
         {
           "symbol": "BELRISE",
@@ -1077,7 +1077,7 @@
           "delivery_spike_pct": -70.3,
           "above_20_ema": true,
           "above_50_ema": true,
-          "rs_20d": 18.06
+          "rs_20d": 16.68
         }
       ],
       "laggards": [
@@ -1091,7 +1091,7 @@
           "delivery_spike_pct": 14.8,
           "above_20_ema": false,
           "above_50_ema": false,
-          "rs_20d": -9.04
+          "rs_20d": -10.42
         },
         {
           "symbol": "HYUNDAI",
@@ -1103,7 +1103,7 @@
           "delivery_spike_pct": 16.9,
           "above_20_ema": false,
           "above_50_ema": false,
-          "rs_20d": -14.01
+          "rs_20d": -15.39
         },
         {
           "symbol": "JBMA",
@@ -1115,20 +1115,155 @@
           "delivery_spike_pct": -3.9,
           "above_20_ema": false,
           "above_50_ema": false,
-          "rs_20d": -13.11
+          "rs_20d": -14.49
         }
       ],
       "rank": 8
     },
     {
-      "sector": "Information Technology",
-      "display_name": "IT & Tech",
-      "total_score": 34.0,
+      "sector": "Consumer Durables",
+      "display_name": "Consumer Durables",
+      "total_score": 33.0,
       "grade": "Weakening",
       "status": "WEAKENING",
       "quadrant": "Weakening",
       "pillar_scores": {
-        "rs_score": 16.0,
+        "rs_score": 14.0,
+        "breadth_score": 7.0,
+        "flow_score": 12.0
+      },
+      "metrics": {
+        "stocks_count": 16,
+        "advances": 5,
+        "declines": 11,
+        "ad_ratio": 0.45,
+        "pct_above_20_ema": 18.8,
+        "pct_above_50_ema": 31.2,
+        "return_1d": -0.56,
+        "return_5d": -2.38,
+        "return_20d": -4.4,
+        "rs_1d": -0.18,
+        "rs_5d": -0.7,
+        "rs_20d": -4.86,
+        "delivery_weighted_return_1d": 0.57,
+        "total_turnover_cr": 2405.55,
+        "delivery_turnover_cr": 921.63,
+        "avg_delivery_pct": 43.8,
+        "delivery_spike_pct": -8.5,
+        "flow_bias": "OUTFLOW",
+        "flow_bias_display": "Capital Outflow"
+      },
+      "leaders": [
+        {
+          "symbol": "KALYANKJIL",
+          "name": "Kalyan Jewellers India Ltd.",
+          "close": 701.0,
+          "change_pct": 2.43,
+          "delivery_turnover_cr": 105.18,
+          "delivery_pct": 15.2,
+          "delivery_spike_pct": -26.3,
+          "above_20_ema": true,
+          "above_50_ema": true,
+          "rs_20d": 6.91
+        },
+        {
+          "symbol": "TITAN",
+          "name": "Titan Company Ltd.",
+          "close": 4800.0,
+          "change_pct": 1.22,
+          "delivery_turnover_cr": 346.1,
+          "delivery_pct": 54.2,
+          "delivery_spike_pct": -1.6,
+          "above_20_ema": true,
+          "above_50_ema": true,
+          "rs_20d": 2.1
+        },
+        {
+          "symbol": "CROMPTON",
+          "name": "Crompton Greaves Consumer Electricals Ltd.",
+          "close": 224.55,
+          "change_pct": -0.86,
+          "delivery_turnover_cr": 49.34,
+          "delivery_pct": 31.7,
+          "delivery_spike_pct": -15.4,
+          "above_20_ema": true,
+          "above_50_ema": true,
+          "rs_20d": 2.07
+        },
+        {
+          "symbol": "VOLTAS",
+          "name": "Voltas Ltd.",
+          "close": 1194.0,
+          "change_pct": 1.5,
+          "delivery_turnover_cr": 132.1,
+          "delivery_pct": 51.9,
+          "delivery_spike_pct": 17.5,
+          "above_20_ema": false,
+          "above_50_ema": true,
+          "rs_20d": -2.47
+        },
+        {
+          "symbol": "BLUESTARCO",
+          "name": "Blue Star Ltd.",
+          "close": 1698.0,
+          "change_pct": 0.5,
+          "delivery_turnover_cr": 24.39,
+          "delivery_pct": 39.9,
+          "delivery_spike_pct": 9.4,
+          "above_20_ema": false,
+          "above_50_ema": true,
+          "rs_20d": -5.34
+        }
+      ],
+      "laggards": [
+        {
+          "symbol": "WHIRLPOOL",
+          "name": "Whirlpool of India Ltd.",
+          "close": 759.0,
+          "change_pct": -2.91,
+          "delivery_turnover_cr": 3.6,
+          "delivery_pct": 48.5,
+          "delivery_spike_pct": -17.9,
+          "above_20_ema": false,
+          "above_50_ema": false,
+          "rs_20d": -6.59
+        },
+        {
+          "symbol": "JSWDULUX",
+          "name": "JSW Dulux Ltd.",
+          "close": 251.1,
+          "change_pct": -1.47,
+          "delivery_turnover_cr": 2.44,
+          "delivery_pct": 50.5,
+          "delivery_spike_pct": -12.5,
+          "above_20_ema": false,
+          "above_50_ema": false,
+          "rs_20d": -8.11
+        },
+        {
+          "symbol": "HAVELLS",
+          "name": "Havells India Ltd.",
+          "close": 1042.9,
+          "change_pct": -0.87,
+          "delivery_turnover_cr": 8.0,
+          "delivery_pct": 40.8,
+          "delivery_spike_pct": -23.7,
+          "above_20_ema": false,
+          "above_50_ema": false,
+          "rs_20d": -12.38
+        }
+      ],
+      "rank": 9
+    },
+    {
+      "sector": "Information Technology",
+      "display_name": "IT & Tech",
+      "total_score": 31.0,
+      "grade": "Weakening",
+      "status": "WEAKENING",
+      "quadrant": "Weakening",
+      "pillar_scores": {
+        "rs_score": 13.0,
         "breadth_score": 7.0,
         "flow_score": 11.0
       },
@@ -1142,14 +1277,14 @@
         "return_1d": -0.58,
         "return_5d": -2.11,
         "return_20d": -0.09,
-        "rs_1d": 0.07,
-        "rs_5d": -0.69,
-        "rs_20d": 0.83,
+        "rs_1d": -0.2,
+        "rs_5d": -0.43,
+        "rs_20d": -0.55,
         "delivery_weighted_return_1d": -0.01,
-        "total_turnover_cr": 3980.15,
-        "delivery_turnover_cr": 1662.76,
-        "avg_delivery_pct": 42.0,
-        "delivery_spike_pct": -35.9,
+        "total_turnover_cr": 3983.26,
+        "delivery_turnover_cr": 1677.12,
+        "avg_delivery_pct": 41.8,
+        "delivery_spike_pct": -35.5,
         "flow_bias": "OUTFLOW",
         "flow_bias_display": "Capital Outflow"
       },
@@ -1164,7 +1299,7 @@
           "delivery_spike_pct": -8.9,
           "above_20_ema": true,
           "above_50_ema": true,
-          "rs_20d": 29.73
+          "rs_20d": 28.35
         },
         {
           "symbol": "LTTS",
@@ -1176,7 +1311,7 @@
           "delivery_spike_pct": -26.8,
           "above_20_ema": true,
           "above_50_ema": true,
-          "rs_20d": 12.46
+          "rs_20d": 11.08
         },
         {
           "symbol": "NETWEB",
@@ -1188,7 +1323,7 @@
           "delivery_spike_pct": 7.0,
           "above_20_ema": true,
           "above_50_ema": true,
-          "rs_20d": 10.31
+          "rs_20d": 8.93
         },
         {
           "symbol": "COFORGE",
@@ -1200,7 +1335,7 @@
           "delivery_spike_pct": -2.0,
           "above_20_ema": true,
           "above_50_ema": true,
-          "rs_20d": 8.73
+          "rs_20d": 7.35
         },
         {
           "symbol": "TECHM",
@@ -1212,7 +1347,7 @@
           "delivery_spike_pct": -4.2,
           "above_20_ema": true,
           "above_50_ema": true,
-          "rs_20d": 7.9
+          "rs_20d": 6.52
         }
       ],
       "laggards": [
@@ -1226,7 +1361,7 @@
           "delivery_spike_pct": -7.4,
           "above_20_ema": false,
           "above_50_ema": false,
-          "rs_20d": -7.91
+          "rs_20d": -9.29
         },
         {
           "symbol": "BSOFT",
@@ -1238,7 +1373,7 @@
           "delivery_spike_pct": 25.3,
           "above_20_ema": false,
           "above_50_ema": false,
-          "rs_20d": -11.45
+          "rs_20d": -12.83
         },
         {
           "symbol": "INTELLECT",
@@ -1250,142 +1385,7 @@
           "delivery_spike_pct": 5.4,
           "above_20_ema": false,
           "above_50_ema": false,
-          "rs_20d": -15.39
-        }
-      ],
-      "rank": 9
-    },
-    {
-      "sector": "Textiles",
-      "display_name": "Textiles",
-      "total_score": 34.0,
-      "grade": "Weakening",
-      "status": "WEAKENING",
-      "quadrant": "Weakening",
-      "pillar_scores": {
-        "rs_score": 11.0,
-        "breadth_score": 11.0,
-        "flow_score": 12.0
-      },
-      "metrics": {
-        "stocks_count": 5,
-        "advances": 0,
-        "declines": 5,
-        "ad_ratio": 0.0,
-        "pct_above_20_ema": 20.0,
-        "pct_above_50_ema": 60.0,
-        "return_1d": -2.65,
-        "return_5d": -5.47,
-        "return_20d": -0.17,
-        "rs_1d": -2.0,
-        "rs_5d": -4.05,
-        "rs_20d": 0.75,
-        "delivery_weighted_return_1d": -3.27,
-        "total_turnover_cr": 326.17,
-        "delivery_turnover_cr": 144.36,
-        "avg_delivery_pct": 46.4,
-        "delivery_spike_pct": 28.8,
-        "flow_bias": "DISTRIBUTION",
-        "flow_bias_display": "Heavy Distribution"
-      },
-      "leaders": [
-        {
-          "symbol": "KPRMILL",
-          "name": "K.P.R. Mill Ltd.",
-          "close": 1224.3,
-          "change_pct": -1.13,
-          "delivery_turnover_cr": 20.25,
-          "delivery_pct": 41.0,
-          "delivery_spike_pct": -10.9,
-          "above_20_ema": true,
-          "above_50_ema": true,
-          "rs_20d": 2.36
-        },
-        {
-          "symbol": "TRIDENT",
-          "name": "Trident Ltd.",
-          "close": 24.45,
-          "change_pct": -3.24,
-          "delivery_turnover_cr": 8.12,
-          "delivery_pct": 36.5,
-          "delivery_spike_pct": 67.5,
-          "above_20_ema": false,
-          "above_50_ema": true,
-          "rs_20d": 6.44
-        },
-        {
-          "symbol": "WELSPUNLIV",
-          "name": "Welspun Living Ltd.",
-          "close": 261.2,
-          "change_pct": -5.14,
-          "delivery_turnover_cr": 69.93,
-          "delivery_pct": 42.5,
-          "delivery_spike_pct": 17.5,
-          "above_20_ema": false,
-          "above_50_ema": true,
-          "rs_20d": -2.61
-        },
-        {
-          "symbol": "PAGEIND",
-          "name": "Page Industries Ltd.",
-          "close": 29900.0,
-          "change_pct": -1.14,
-          "delivery_turnover_cr": 38.28,
-          "delivery_pct": 49.2,
-          "delivery_spike_pct": 5.9,
-          "above_20_ema": false,
-          "above_50_ema": false,
-          "rs_20d": 0.26
-        },
-        {
-          "symbol": "VTL",
-          "name": "Vardhman Textiles Ltd.",
-          "close": 504.9,
-          "change_pct": -2.61,
-          "delivery_turnover_cr": 7.78,
-          "delivery_pct": 62.9,
-          "delivery_spike_pct": 31.9,
-          "above_20_ema": false,
-          "above_50_ema": false,
-          "rs_20d": -2.71
-        }
-      ],
-      "laggards": [
-        {
-          "symbol": "WELSPUNLIV",
-          "name": "Welspun Living Ltd.",
-          "close": 261.2,
-          "change_pct": -5.14,
-          "delivery_turnover_cr": 69.93,
-          "delivery_pct": 42.5,
-          "delivery_spike_pct": 17.5,
-          "above_20_ema": false,
-          "above_50_ema": true,
-          "rs_20d": -2.61
-        },
-        {
-          "symbol": "PAGEIND",
-          "name": "Page Industries Ltd.",
-          "close": 29900.0,
-          "change_pct": -1.14,
-          "delivery_turnover_cr": 38.28,
-          "delivery_pct": 49.2,
-          "delivery_spike_pct": 5.9,
-          "above_20_ema": false,
-          "above_50_ema": false,
-          "rs_20d": 0.26
-        },
-        {
-          "symbol": "VTL",
-          "name": "Vardhman Textiles Ltd.",
-          "close": 504.9,
-          "change_pct": -2.61,
-          "delivery_turnover_cr": 7.78,
-          "delivery_pct": 62.9,
-          "delivery_spike_pct": 31.9,
-          "above_20_ema": false,
-          "above_50_ema": false,
-          "rs_20d": -2.71
+          "rs_20d": -16.77
         }
       ],
       "rank": 10
@@ -1393,12 +1393,12 @@
     {
       "sector": "Realty",
       "display_name": "Realty",
-      "total_score": 32.0,
-      "grade": "Weakening",
-      "status": "WEAKENING",
-      "quadrant": "Weakening",
+      "total_score": 28.0,
+      "grade": "Lagging",
+      "status": "LAGGING",
+      "quadrant": "Lagging",
       "pillar_scores": {
-        "rs_score": 13.0,
+        "rs_score": 9.0,
         "breadth_score": 9.0,
         "flow_score": 10.0
       },
@@ -1412,9 +1412,9 @@
         "return_1d": -0.85,
         "return_5d": -2.89,
         "return_20d": -2.55,
-        "rs_1d": -0.2,
-        "rs_5d": -1.47,
-        "rs_20d": -1.63,
+        "rs_1d": -0.47,
+        "rs_5d": -1.21,
+        "rs_20d": -3.01,
         "delivery_weighted_return_1d": 0.0,
         "total_turnover_cr": 927.32,
         "delivery_turnover_cr": 395.89,
@@ -1434,7 +1434,7 @@
           "delivery_spike_pct": -2.9,
           "above_20_ema": true,
           "above_50_ema": true,
-          "rs_20d": 4.59
+          "rs_20d": 3.21
         },
         {
           "symbol": "ABREL",
@@ -1446,7 +1446,7 @@
           "delivery_spike_pct": 16.8,
           "above_20_ema": true,
           "above_50_ema": true,
-          "rs_20d": 3.12
+          "rs_20d": 1.74
         },
         {
           "symbol": "DLF",
@@ -1458,7 +1458,7 @@
           "delivery_spike_pct": -10.5,
           "above_20_ema": false,
           "above_50_ema": true,
-          "rs_20d": 0.04
+          "rs_20d": -1.34
         },
         {
           "symbol": "PHOENIXLTD",
@@ -1470,7 +1470,7 @@
           "delivery_spike_pct": -0.1,
           "above_20_ema": false,
           "above_50_ema": true,
-          "rs_20d": -1.24
+          "rs_20d": -2.62
         },
         {
           "symbol": "PRESTIGE",
@@ -1482,7 +1482,7 @@
           "delivery_spike_pct": 8.8,
           "above_20_ema": false,
           "above_50_ema": false,
-          "rs_20d": -0.98
+          "rs_20d": -2.36
         }
       ],
       "laggards": [
@@ -1496,7 +1496,7 @@
           "delivery_spike_pct": -7.1,
           "above_20_ema": false,
           "above_50_ema": false,
-          "rs_20d": -4.19
+          "rs_20d": -5.57
         },
         {
           "symbol": "ANANTRAJ",
@@ -1508,7 +1508,7 @@
           "delivery_spike_pct": -15.8,
           "above_20_ema": false,
           "above_50_ema": false,
-          "rs_20d": -6.88
+          "rs_20d": -8.26
         },
         {
           "symbol": "OBEROIRLTY",
@@ -1520,280 +1520,10 @@
           "delivery_spike_pct": -23.7,
           "above_20_ema": false,
           "above_50_ema": false,
-          "rs_20d": -4.32
+          "rs_20d": -5.7
         }
       ],
       "rank": 11
-    },
-    {
-      "sector": "Fast Moving Consumer Goods",
-      "display_name": "FMCG",
-      "total_score": 29.0,
-      "grade": "Lagging",
-      "status": "LAGGING",
-      "quadrant": "Lagging",
-      "pillar_scores": {
-        "rs_score": 11.0,
-        "breadth_score": 7.0,
-        "flow_score": 11.0
-      },
-      "metrics": {
-        "stocks_count": 28,
-        "advances": 6,
-        "declines": 21,
-        "ad_ratio": 0.29,
-        "pct_above_20_ema": 28.6,
-        "pct_above_50_ema": 35.7,
-        "return_1d": -0.93,
-        "return_5d": -1.67,
-        "return_20d": -2.26,
-        "rs_1d": -0.28,
-        "rs_5d": -0.25,
-        "rs_20d": -1.34,
-        "delivery_weighted_return_1d": -0.62,
-        "total_turnover_cr": 2119.96,
-        "delivery_turnover_cr": 1069.03,
-        "avg_delivery_pct": 48.5,
-        "delivery_spike_pct": -24.9,
-        "flow_bias": "OUTFLOW",
-        "flow_bias_display": "Capital Outflow"
-      },
-      "leaders": [
-        {
-          "symbol": "DOMS",
-          "name": "DOMS Industries Ltd.",
-          "close": 2413.7,
-          "change_pct": -2.84,
-          "delivery_turnover_cr": 2.15,
-          "delivery_pct": 35.6,
-          "delivery_spike_pct": -25.1,
-          "above_20_ema": true,
-          "above_50_ema": true,
-          "rs_20d": 14.19
-        },
-        {
-          "symbol": "HONASA",
-          "name": "Honasa Consumer Ltd.",
-          "close": 569.45,
-          "change_pct": 1.71,
-          "delivery_turnover_cr": 50.73,
-          "delivery_pct": 49.7,
-          "delivery_spike_pct": 3.7,
-          "above_20_ema": true,
-          "above_50_ema": true,
-          "rs_20d": 6.42
-        },
-        {
-          "symbol": "HINDUNILVR",
-          "name": "Hindustan Unilever Ltd.",
-          "close": 2152.5,
-          "change_pct": -1.05,
-          "delivery_turnover_cr": 62.95,
-          "delivery_pct": 51.4,
-          "delivery_spike_pct": -14.8,
-          "above_20_ema": true,
-          "above_50_ema": true,
-          "rs_20d": 7.53
-        },
-        {
-          "symbol": "GILLETTE",
-          "name": "Gillette India Ltd.",
-          "close": 7466.5,
-          "change_pct": 0.79,
-          "delivery_turnover_cr": 3.96,
-          "delivery_pct": 48.9,
-          "delivery_spike_pct": -15.6,
-          "above_20_ema": true,
-          "above_50_ema": true,
-          "rs_20d": 5.84
-        },
-        {
-          "symbol": "MARICO",
-          "name": "Marico Ltd.",
-          "close": 948.45,
-          "change_pct": -0.16,
-          "delivery_turnover_cr": 55.31,
-          "delivery_pct": 61.3,
-          "delivery_spike_pct": 0.6,
-          "above_20_ema": true,
-          "above_50_ema": true,
-          "rs_20d": 4.07
-        }
-      ],
-      "laggards": [
-        {
-          "symbol": "AWL",
-          "name": "AWL Agri Business Ltd.",
-          "close": 153.84,
-          "change_pct": -1.96,
-          "delivery_turnover_cr": 12.45,
-          "delivery_pct": 48.9,
-          "delivery_spike_pct": -6.7,
-          "above_20_ema": false,
-          "above_50_ema": false,
-          "rs_20d": -7.4
-        },
-        {
-          "symbol": "COLPAL",
-          "name": "Colgate Palmolive (India) Ltd.",
-          "close": 1624.0,
-          "change_pct": -3.62,
-          "delivery_turnover_cr": 25.39,
-          "delivery_pct": 33.3,
-          "delivery_spike_pct": -31.1,
-          "above_20_ema": false,
-          "above_50_ema": false,
-          "rs_20d": -6.57
-        },
-        {
-          "symbol": "PATANJALI",
-          "name": "Patanjali Foods Ltd.",
-          "close": 300.8,
-          "change_pct": -1.7,
-          "delivery_turnover_cr": 76.11,
-          "delivery_pct": 37.1,
-          "delivery_spike_pct": 26.1,
-          "above_20_ema": false,
-          "above_50_ema": false,
-          "rs_20d": -24.94
-        }
-      ],
-      "rank": 12
-    },
-    {
-      "sector": "Consumer Durables",
-      "display_name": "Consumer Durables",
-      "total_score": 28.0,
-      "grade": "Lagging",
-      "status": "LAGGING",
-      "quadrant": "Lagging",
-      "pillar_scores": {
-        "rs_score": 12.0,
-        "breadth_score": 7.0,
-        "flow_score": 9.0
-      },
-      "metrics": {
-        "stocks_count": 16,
-        "advances": 5,
-        "declines": 11,
-        "ad_ratio": 0.45,
-        "pct_above_20_ema": 18.8,
-        "pct_above_50_ema": 31.2,
-        "return_1d": -0.56,
-        "return_5d": -2.38,
-        "return_20d": -4.4,
-        "rs_1d": 0.09,
-        "rs_5d": -0.96,
-        "rs_20d": -3.48,
-        "delivery_weighted_return_1d": 0.46,
-        "total_turnover_cr": 2405.55,
-        "delivery_turnover_cr": 837.91,
-        "avg_delivery_pct": 42.2,
-        "delivery_spike_pct": -16.7,
-        "flow_bias": "OUTFLOW",
-        "flow_bias_display": "Capital Outflow"
-      },
-      "leaders": [
-        {
-          "symbol": "KALYANKJIL",
-          "name": "Kalyan Jewellers India Ltd.",
-          "close": 701.0,
-          "change_pct": 2.43,
-          "delivery_turnover_cr": 105.18,
-          "delivery_pct": 15.2,
-          "delivery_spike_pct": -26.3,
-          "above_20_ema": true,
-          "above_50_ema": true,
-          "rs_20d": 8.29
-        },
-        {
-          "symbol": "TITAN",
-          "name": "Titan Company Ltd.",
-          "close": 4800.0,
-          "change_pct": 1.22,
-          "delivery_turnover_cr": 346.1,
-          "delivery_pct": 54.2,
-          "delivery_spike_pct": -1.6,
-          "above_20_ema": true,
-          "above_50_ema": true,
-          "rs_20d": 3.48
-        },
-        {
-          "symbol": "CROMPTON",
-          "name": "Crompton Greaves Consumer Electricals Ltd.",
-          "close": 224.55,
-          "change_pct": -0.86,
-          "delivery_turnover_cr": 49.34,
-          "delivery_pct": 31.7,
-          "delivery_spike_pct": -15.4,
-          "above_20_ema": true,
-          "above_50_ema": true,
-          "rs_20d": 3.45
-        },
-        {
-          "symbol": "VOLTAS",
-          "name": "Voltas Ltd.",
-          "close": 1194.0,
-          "change_pct": 1.5,
-          "delivery_turnover_cr": 46.84,
-          "delivery_pct": 27.7,
-          "delivery_spike_pct": -34.8,
-          "above_20_ema": false,
-          "above_50_ema": true,
-          "rs_20d": -1.09
-        },
-        {
-          "symbol": "BLUESTARCO",
-          "name": "Blue Star Ltd.",
-          "close": 1698.0,
-          "change_pct": 0.5,
-          "delivery_turnover_cr": 24.39,
-          "delivery_pct": 39.9,
-          "delivery_spike_pct": 9.4,
-          "above_20_ema": false,
-          "above_50_ema": true,
-          "rs_20d": -3.96
-        }
-      ],
-      "laggards": [
-        {
-          "symbol": "WHIRLPOOL",
-          "name": "Whirlpool of India Ltd.",
-          "close": 759.0,
-          "change_pct": -2.91,
-          "delivery_turnover_cr": 5.14,
-          "delivery_pct": 47.1,
-          "delivery_spike_pct": -18.6,
-          "above_20_ema": false,
-          "above_50_ema": false,
-          "rs_20d": -5.21
-        },
-        {
-          "symbol": "JSWDULUX",
-          "name": "JSW Dulux Ltd.",
-          "close": 251.1,
-          "change_pct": -1.47,
-          "delivery_turnover_cr": 2.44,
-          "delivery_pct": 50.5,
-          "delivery_spike_pct": -12.5,
-          "above_20_ema": false,
-          "above_50_ema": false,
-          "rs_20d": -6.73
-        },
-        {
-          "symbol": "HAVELLS",
-          "name": "Havells India Ltd.",
-          "close": 1042.9,
-          "change_pct": -0.87,
-          "delivery_turnover_cr": 8.0,
-          "delivery_pct": 40.8,
-          "delivery_spike_pct": -23.7,
-          "above_20_ema": false,
-          "above_50_ema": false,
-          "rs_20d": -11.0
-        }
-      ],
-      "rank": 13
     },
     {
       "sector": "Telecommunication",
@@ -1817,13 +1547,13 @@
         "return_1d": -1.42,
         "return_5d": -3.46,
         "return_20d": -6.09,
-        "rs_1d": -0.77,
-        "rs_5d": -2.04,
-        "rs_20d": -5.17,
+        "rs_1d": -1.04,
+        "rs_5d": -1.78,
+        "rs_20d": -6.55,
         "delivery_weighted_return_1d": -1.31,
         "total_turnover_cr": 2213.83,
-        "delivery_turnover_cr": 1216.56,
-        "avg_delivery_pct": 42.6,
+        "delivery_turnover_cr": 1216.88,
+        "avg_delivery_pct": 44.0,
         "delivery_spike_pct": 7.9,
         "flow_bias": "NEUTRAL",
         "flow_bias_display": "Neutral Flow"
@@ -1839,7 +1569,7 @@
           "delivery_spike_pct": 19.3,
           "above_20_ema": false,
           "above_50_ema": false,
-          "rs_20d": -1.66
+          "rs_20d": -3.04
         },
         {
           "symbol": "TATACOMM",
@@ -1851,7 +1581,7 @@
           "delivery_spike_pct": 7.8,
           "above_20_ema": false,
           "above_50_ema": false,
-          "rs_20d": -0.36
+          "rs_20d": -1.74
         },
         {
           "symbol": "BHARTIHEXA",
@@ -1863,7 +1593,7 @@
           "delivery_spike_pct": -4.0,
           "above_20_ema": false,
           "above_50_ema": false,
-          "rs_20d": -4.75
+          "rs_20d": -6.13
         },
         {
           "symbol": "TEJASNET",
@@ -1875,7 +1605,7 @@
           "delivery_spike_pct": -15.9,
           "above_20_ema": false,
           "above_50_ema": false,
-          "rs_20d": -0.09
+          "rs_20d": -1.47
         },
         {
           "symbol": "INDUSTOWER",
@@ -1887,7 +1617,7 @@
           "delivery_spike_pct": 9.0,
           "above_20_ema": false,
           "above_50_ema": false,
-          "rs_20d": -3.18
+          "rs_20d": -4.56
         }
       ],
       "laggards": [
@@ -1901,7 +1631,7 @@
           "delivery_spike_pct": -29.0,
           "above_20_ema": false,
           "above_50_ema": false,
-          "rs_20d": -8.15
+          "rs_20d": -9.53
         },
         {
           "symbol": "ITI",
@@ -1913,19 +1643,289 @@
           "delivery_spike_pct": 1.6,
           "above_20_ema": false,
           "above_50_ema": false,
-          "rs_20d": -9.85
+          "rs_20d": -11.23
         },
         {
           "symbol": "TTML",
           "name": "Tata Teleservices (Maharashtra) Ltd.",
           "close": 29.41,
           "change_pct": -1.18,
-          "delivery_turnover_cr": 3.36,
-          "delivery_pct": 35.0,
-          "delivery_spike_pct": -2.0,
+          "delivery_turnover_cr": 3.68,
+          "delivery_pct": 49.5,
+          "delivery_spike_pct": 38.2,
           "above_20_ema": false,
           "above_50_ema": false,
-          "rs_20d": -14.32
+          "rs_20d": -15.7
+        }
+      ],
+      "rank": 12
+    },
+    {
+      "sector": "Fast Moving Consumer Goods",
+      "display_name": "FMCG",
+      "total_score": 27.0,
+      "grade": "Lagging",
+      "status": "LAGGING",
+      "quadrant": "Lagging",
+      "pillar_scores": {
+        "rs_score": 9.0,
+        "breadth_score": 7.0,
+        "flow_score": 11.0
+      },
+      "metrics": {
+        "stocks_count": 28,
+        "advances": 6,
+        "declines": 21,
+        "ad_ratio": 0.29,
+        "pct_above_20_ema": 28.6,
+        "pct_above_50_ema": 35.7,
+        "return_1d": -0.93,
+        "return_5d": -1.67,
+        "return_20d": -2.26,
+        "rs_1d": -0.55,
+        "rs_5d": 0.01,
+        "rs_20d": -2.72,
+        "delivery_weighted_return_1d": -0.61,
+        "total_turnover_cr": 2122.67,
+        "delivery_turnover_cr": 1091.47,
+        "avg_delivery_pct": 48.9,
+        "delivery_spike_pct": -23.6,
+        "flow_bias": "OUTFLOW",
+        "flow_bias_display": "Capital Outflow"
+      },
+      "leaders": [
+        {
+          "symbol": "DOMS",
+          "name": "DOMS Industries Ltd.",
+          "close": 2413.7,
+          "change_pct": -2.84,
+          "delivery_turnover_cr": 2.15,
+          "delivery_pct": 35.6,
+          "delivery_spike_pct": -25.1,
+          "above_20_ema": true,
+          "above_50_ema": true,
+          "rs_20d": 12.81
+        },
+        {
+          "symbol": "HONASA",
+          "name": "Honasa Consumer Ltd.",
+          "close": 569.45,
+          "change_pct": 1.71,
+          "delivery_turnover_cr": 50.73,
+          "delivery_pct": 49.7,
+          "delivery_spike_pct": 3.7,
+          "above_20_ema": true,
+          "above_50_ema": true,
+          "rs_20d": 5.04
+        },
+        {
+          "symbol": "HINDUNILVR",
+          "name": "Hindustan Unilever Ltd.",
+          "close": 2152.5,
+          "change_pct": -1.05,
+          "delivery_turnover_cr": 62.95,
+          "delivery_pct": 51.4,
+          "delivery_spike_pct": -14.8,
+          "above_20_ema": true,
+          "above_50_ema": true,
+          "rs_20d": 6.15
+        },
+        {
+          "symbol": "GILLETTE",
+          "name": "Gillette India Ltd.",
+          "close": 7466.5,
+          "change_pct": 0.79,
+          "delivery_turnover_cr": 3.96,
+          "delivery_pct": 48.9,
+          "delivery_spike_pct": -15.6,
+          "above_20_ema": true,
+          "above_50_ema": true,
+          "rs_20d": 4.46
+        },
+        {
+          "symbol": "MARICO",
+          "name": "Marico Ltd.",
+          "close": 948.45,
+          "change_pct": -0.16,
+          "delivery_turnover_cr": 55.31,
+          "delivery_pct": 61.3,
+          "delivery_spike_pct": 0.6,
+          "above_20_ema": true,
+          "above_50_ema": true,
+          "rs_20d": 2.69
+        }
+      ],
+      "laggards": [
+        {
+          "symbol": "AWL",
+          "name": "AWL Agri Business Ltd.",
+          "close": 153.84,
+          "change_pct": -1.96,
+          "delivery_turnover_cr": 12.45,
+          "delivery_pct": 48.9,
+          "delivery_spike_pct": -6.7,
+          "above_20_ema": false,
+          "above_50_ema": false,
+          "rs_20d": -8.78
+        },
+        {
+          "symbol": "COLPAL",
+          "name": "Colgate Palmolive (India) Ltd.",
+          "close": 1624.0,
+          "change_pct": -3.62,
+          "delivery_turnover_cr": 25.39,
+          "delivery_pct": 33.3,
+          "delivery_spike_pct": -31.1,
+          "above_20_ema": false,
+          "above_50_ema": false,
+          "rs_20d": -7.95
+        },
+        {
+          "symbol": "PATANJALI",
+          "name": "Patanjali Foods Ltd.",
+          "close": 300.8,
+          "change_pct": -1.7,
+          "delivery_turnover_cr": 76.11,
+          "delivery_pct": 37.1,
+          "delivery_spike_pct": 26.1,
+          "above_20_ema": false,
+          "above_50_ema": false,
+          "rs_20d": -26.32
+        }
+      ],
+      "rank": 13
+    },
+    {
+      "sector": "Textiles",
+      "display_name": "Textiles",
+      "total_score": 27.0,
+      "grade": "Lagging",
+      "status": "LAGGING",
+      "quadrant": "Lagging",
+      "pillar_scores": {
+        "rs_score": 8.0,
+        "breadth_score": 11.0,
+        "flow_score": 8.0
+      },
+      "metrics": {
+        "stocks_count": 5,
+        "advances": 0,
+        "declines": 5,
+        "ad_ratio": 0.0,
+        "pct_above_20_ema": 20.0,
+        "pct_above_50_ema": 60.0,
+        "return_1d": -2.65,
+        "return_5d": -5.47,
+        "return_20d": -0.17,
+        "rs_1d": -2.27,
+        "rs_5d": -3.79,
+        "rs_20d": -0.63,
+        "delivery_weighted_return_1d": -2.67,
+        "total_turnover_cr": 326.12,
+        "delivery_turnover_cr": 105.54,
+        "avg_delivery_pct": 43.2,
+        "delivery_spike_pct": -2.3,
+        "flow_bias": "OUTFLOW",
+        "flow_bias_display": "Capital Outflow"
+      },
+      "leaders": [
+        {
+          "symbol": "KPRMILL",
+          "name": "K.P.R. Mill Ltd.",
+          "close": 1224.3,
+          "change_pct": -1.13,
+          "delivery_turnover_cr": 20.25,
+          "delivery_pct": 41.0,
+          "delivery_spike_pct": -10.9,
+          "above_20_ema": true,
+          "above_50_ema": true,
+          "rs_20d": 0.98
+        },
+        {
+          "symbol": "TRIDENT",
+          "name": "Trident Ltd.",
+          "close": 24.45,
+          "change_pct": -3.24,
+          "delivery_turnover_cr": 8.12,
+          "delivery_pct": 36.5,
+          "delivery_spike_pct": 67.5,
+          "above_20_ema": false,
+          "above_50_ema": true,
+          "rs_20d": 5.06
+        },
+        {
+          "symbol": "WELSPUNLIV",
+          "name": "Welspun Living Ltd.",
+          "close": 261.2,
+          "change_pct": -5.14,
+          "delivery_turnover_cr": 34.62,
+          "delivery_pct": 34.1,
+          "delivery_spike_pct": -3.9,
+          "above_20_ema": false,
+          "above_50_ema": true,
+          "rs_20d": -3.99
+        },
+        {
+          "symbol": "PAGEIND",
+          "name": "Page Industries Ltd.",
+          "close": 29900.0,
+          "change_pct": -1.14,
+          "delivery_turnover_cr": 38.28,
+          "delivery_pct": 49.2,
+          "delivery_spike_pct": 5.9,
+          "above_20_ema": false,
+          "above_50_ema": false,
+          "rs_20d": -1.12
+        },
+        {
+          "symbol": "VTL",
+          "name": "Vardhman Textiles Ltd.",
+          "close": 504.9,
+          "change_pct": -2.61,
+          "delivery_turnover_cr": 4.27,
+          "delivery_pct": 55.1,
+          "delivery_spike_pct": 19.8,
+          "above_20_ema": false,
+          "above_50_ema": false,
+          "rs_20d": -4.09
+        }
+      ],
+      "laggards": [
+        {
+          "symbol": "WELSPUNLIV",
+          "name": "Welspun Living Ltd.",
+          "close": 261.2,
+          "change_pct": -5.14,
+          "delivery_turnover_cr": 34.62,
+          "delivery_pct": 34.1,
+          "delivery_spike_pct": -3.9,
+          "above_20_ema": false,
+          "above_50_ema": true,
+          "rs_20d": -3.99
+        },
+        {
+          "symbol": "PAGEIND",
+          "name": "Page Industries Ltd.",
+          "close": 29900.0,
+          "change_pct": -1.14,
+          "delivery_turnover_cr": 38.28,
+          "delivery_pct": 49.2,
+          "delivery_spike_pct": 5.9,
+          "above_20_ema": false,
+          "above_50_ema": false,
+          "rs_20d": -1.12
+        },
+        {
+          "symbol": "VTL",
+          "name": "Vardhman Textiles Ltd.",
+          "close": 504.9,
+          "change_pct": -2.61,
+          "delivery_turnover_cr": 4.27,
+          "delivery_pct": 55.1,
+          "delivery_spike_pct": 19.8,
+          "above_20_ema": false,
+          "above_50_ema": false,
+          "rs_20d": -4.09
         }
       ],
       "rank": 14
@@ -1933,12 +1933,12 @@
     {
       "sector": "Chemicals",
       "display_name": "Chemicals",
-      "total_score": 27.0,
+      "total_score": 24.0,
       "grade": "Lagging",
       "status": "LAGGING",
       "quadrant": "Lagging",
       "pillar_scores": {
-        "rs_score": 11.0,
+        "rs_score": 8.0,
         "breadth_score": 7.0,
         "flow_score": 9.0
       },
@@ -1952,14 +1952,14 @@
         "return_1d": -1.99,
         "return_5d": -2.83,
         "return_20d": -0.39,
-        "rs_1d": -1.34,
-        "rs_5d": -1.41,
-        "rs_20d": 0.53,
-        "delivery_weighted_return_1d": -2.38,
-        "total_turnover_cr": 1349.37,
-        "delivery_turnover_cr": 556.94,
+        "rs_1d": -1.61,
+        "rs_5d": -1.15,
+        "rs_20d": -0.85,
+        "delivery_weighted_return_1d": -2.37,
+        "total_turnover_cr": 1351.1,
+        "delivery_turnover_cr": 567.97,
         "avg_delivery_pct": 41.7,
-        "delivery_spike_pct": -23.7,
+        "delivery_spike_pct": -22.3,
         "flow_bias": "OUTFLOW",
         "flow_bias_display": "Capital Outflow"
       },
@@ -1974,7 +1974,7 @@
           "delivery_spike_pct": 19.1,
           "above_20_ema": true,
           "above_50_ema": true,
-          "rs_20d": 16.95
+          "rs_20d": 15.57
         },
         {
           "symbol": "NAVINFLUOR",
@@ -1986,7 +1986,7 @@
           "delivery_spike_pct": 2.8,
           "above_20_ema": true,
           "above_50_ema": true,
-          "rs_20d": 15.52
+          "rs_20d": 14.14
         },
         {
           "symbol": "FLUOROCHEM",
@@ -1998,7 +1998,7 @@
           "delivery_spike_pct": -11.0,
           "above_20_ema": true,
           "above_50_ema": true,
-          "rs_20d": 12.58
+          "rs_20d": 11.2
         },
         {
           "symbol": "FACT",
@@ -2010,7 +2010,7 @@
           "delivery_spike_pct": 59.6,
           "above_20_ema": true,
           "above_50_ema": true,
-          "rs_20d": 8.02
+          "rs_20d": 6.64
         },
         {
           "symbol": "PARADEEP",
@@ -2022,7 +2022,7 @@
           "delivery_spike_pct": 1.1,
           "above_20_ema": true,
           "above_50_ema": true,
-          "rs_20d": 4.81
+          "rs_20d": 3.43
         }
       ],
       "laggards": [
@@ -2036,7 +2036,7 @@
           "delivery_spike_pct": -36.7,
           "above_20_ema": false,
           "above_50_ema": false,
-          "rs_20d": -10.67
+          "rs_20d": -12.05
         },
         {
           "symbol": "LINDEINDIA",
@@ -2048,7 +2048,7 @@
           "delivery_spike_pct": -49.4,
           "above_20_ema": false,
           "above_50_ema": false,
-          "rs_20d": -10.97
+          "rs_20d": -12.35
         },
         {
           "symbol": "PIIND",
@@ -2060,10 +2060,145 @@
           "delivery_spike_pct": 6.3,
           "above_20_ema": false,
           "above_50_ema": false,
-          "rs_20d": -18.24
+          "rs_20d": -19.62
         }
       ],
       "rank": 15
+    },
+    {
+      "sector": "Construction Materials",
+      "display_name": "Cement & Materials",
+      "total_score": 24.0,
+      "grade": "Lagging",
+      "status": "LAGGING",
+      "quadrant": "Lagging",
+      "pillar_scores": {
+        "rs_score": 6.0,
+        "breadth_score": 4.0,
+        "flow_score": 14.0
+      },
+      "metrics": {
+        "stocks_count": 11,
+        "advances": 2,
+        "declines": 9,
+        "ad_ratio": 0.22,
+        "pct_above_20_ema": 0.0,
+        "pct_above_50_ema": 0.0,
+        "return_1d": -0.85,
+        "return_5d": -4.78,
+        "return_20d": -10.86,
+        "rs_1d": -0.47,
+        "rs_5d": -3.1,
+        "rs_20d": -11.32,
+        "delivery_weighted_return_1d": -0.5,
+        "total_turnover_cr": 637.12,
+        "delivery_turnover_cr": 438.41,
+        "avg_delivery_pct": 51.8,
+        "delivery_spike_pct": 19.4,
+        "flow_bias": "DISTRIBUTION",
+        "flow_bias_display": "Heavy Distribution"
+      },
+      "leaders": [
+        {
+          "symbol": "GRASIM",
+          "name": "Grasim Industries Ltd.",
+          "close": 3061.5,
+          "change_pct": -1.55,
+          "delivery_turnover_cr": 80.77,
+          "delivery_pct": 59.0,
+          "delivery_spike_pct": 6.4,
+          "above_20_ema": false,
+          "above_50_ema": false,
+          "rs_20d": -0.91
+        },
+        {
+          "symbol": "JSWCEMENT",
+          "name": "JSW Cement Ltd.",
+          "close": 121.99,
+          "change_pct": -1.29,
+          "delivery_turnover_cr": 1.94,
+          "delivery_pct": 50.7,
+          "delivery_spike_pct": 12.4,
+          "above_20_ema": false,
+          "above_50_ema": false,
+          "rs_20d": -3.44
+        },
+        {
+          "symbol": "NUVOCO",
+          "name": "Nuvoco Vistas Corporation Ltd.",
+          "close": 335.2,
+          "change_pct": 1.41,
+          "delivery_turnover_cr": 4.94,
+          "delivery_pct": 47.1,
+          "delivery_spike_pct": 1.6,
+          "above_20_ema": false,
+          "above_50_ema": false,
+          "rs_20d": -6.34
+        },
+        {
+          "symbol": "ULTRACEMCO",
+          "name": "UltraTech Cement Ltd.",
+          "close": 11844.0,
+          "change_pct": 0.46,
+          "delivery_turnover_cr": 179.0,
+          "delivery_pct": 54.2,
+          "delivery_spike_pct": -1.5,
+          "above_20_ema": false,
+          "above_50_ema": false,
+          "rs_20d": -6.83
+        },
+        {
+          "symbol": "JKCEMENT",
+          "name": "J.K. Cement Ltd.",
+          "close": 4975.0,
+          "change_pct": -0.21,
+          "delivery_turnover_cr": 4.77,
+          "delivery_pct": 48.2,
+          "delivery_spike_pct": -4.0,
+          "above_20_ema": false,
+          "above_50_ema": false,
+          "rs_20d": -8.99
+        }
+      ],
+      "laggards": [
+        {
+          "symbol": "AMBUJACEM",
+          "name": "Ambuja Cements Ltd.",
+          "close": 323.7,
+          "change_pct": -0.17,
+          "delivery_turnover_cr": 59.62,
+          "delivery_pct": 43.3,
+          "delivery_spike_pct": -11.3,
+          "above_20_ema": false,
+          "above_50_ema": false,
+          "rs_20d": -17.87
+        },
+        {
+          "symbol": "ACC",
+          "name": "ACC Ltd.",
+          "close": 1029.5,
+          "change_pct": -1.99,
+          "delivery_turnover_cr": 54.44,
+          "delivery_pct": 66.9,
+          "delivery_spike_pct": 19.9,
+          "above_20_ema": false,
+          "above_50_ema": false,
+          "rs_20d": -18.48
+        },
+        {
+          "symbol": "INDIACEM",
+          "name": "India Cements Ltd.",
+          "close": 256.1,
+          "change_pct": -1.9,
+          "delivery_turnover_cr": 2.16,
+          "delivery_pct": 38.7,
+          "delivery_spike_pct": -6.1,
+          "above_20_ema": false,
+          "above_50_ema": false,
+          "rs_20d": -20.59
+        }
+      ],
+      "rank": 16
     },
     {
       "sector": "Metals & Mining",
@@ -2087,14 +2222,14 @@
         "return_1d": -0.66,
         "return_5d": -1.99,
         "return_20d": -4.72,
-        "rs_1d": -0.01,
-        "rs_5d": -0.57,
-        "rs_20d": -3.8,
-        "delivery_weighted_return_1d": -0.27,
-        "total_turnover_cr": 2332.79,
-        "delivery_turnover_cr": 1063.71,
-        "avg_delivery_pct": 45.4,
-        "delivery_spike_pct": -55.8,
+        "rs_1d": -0.28,
+        "rs_5d": -0.31,
+        "rs_20d": -5.18,
+        "delivery_weighted_return_1d": -0.28,
+        "total_turnover_cr": 2336.01,
+        "delivery_turnover_cr": 1085.58,
+        "avg_delivery_pct": 45.8,
+        "delivery_spike_pct": -55.0,
         "flow_bias": "OUTFLOW",
         "flow_bias_display": "Capital Outflow"
       },
@@ -2109,7 +2244,7 @@
           "delivery_spike_pct": 0.9,
           "above_20_ema": true,
           "above_50_ema": false,
-          "rs_20d": 3.26
+          "rs_20d": 1.88
         },
         {
           "symbol": "JSWSTEEL",
@@ -2121,7 +2256,7 @@
           "delivery_spike_pct": -29.6,
           "above_20_ema": false,
           "above_50_ema": true,
-          "rs_20d": 1.17
+          "rs_20d": -0.21
         },
         {
           "symbol": "JINDALSTEL",
@@ -2133,7 +2268,7 @@
           "delivery_spike_pct": 22.9,
           "above_20_ema": false,
           "above_50_ema": false,
-          "rs_20d": -2.01
+          "rs_20d": -3.39
         },
         {
           "symbol": "NATIONALUM",
@@ -2145,7 +2280,7 @@
           "delivery_spike_pct": 3.2,
           "above_20_ema": false,
           "above_50_ema": false,
-          "rs_20d": 0.33
+          "rs_20d": -1.05
         },
         {
           "symbol": "JAINREC",
@@ -2157,7 +2292,7 @@
           "delivery_spike_pct": 15.0,
           "above_20_ema": false,
           "above_50_ema": false,
-          "rs_20d": -0.75
+          "rs_20d": -2.13
         }
       ],
       "laggards": [
@@ -2171,7 +2306,7 @@
           "delivery_spike_pct": -14.8,
           "above_20_ema": false,
           "above_50_ema": false,
-          "rs_20d": -8.74
+          "rs_20d": -10.12
         },
         {
           "symbol": "LLOYDSME",
@@ -2183,7 +2318,7 @@
           "delivery_spike_pct": -4.8,
           "above_20_ema": false,
           "above_50_ema": false,
-          "rs_20d": -9.87
+          "rs_20d": -11.25
         },
         {
           "symbol": "ADANIENT",
@@ -2195,10 +2330,10 @@
           "delivery_spike_pct": 1.5,
           "above_20_ema": false,
           "above_50_ema": false,
-          "rs_20d": -14.38
+          "rs_20d": -15.76
         }
       ],
-      "rank": 16
+      "rank": 17
     },
     {
       "sector": "Financial Services",
@@ -2222,14 +2357,14 @@
         "return_1d": -1.27,
         "return_5d": -3.04,
         "return_20d": -3.92,
-        "rs_1d": -0.62,
-        "rs_5d": -1.62,
-        "rs_20d": -3.0,
+        "rs_1d": -0.89,
+        "rs_5d": -1.36,
+        "rs_20d": -4.38,
         "delivery_weighted_return_1d": -1.1,
-        "total_turnover_cr": 20447.04,
-        "delivery_turnover_cr": 10129.25,
-        "avg_delivery_pct": 48.4,
-        "delivery_spike_pct": -5.3,
+        "total_turnover_cr": 20452.25,
+        "delivery_turnover_cr": 10109.62,
+        "avg_delivery_pct": 48.6,
+        "delivery_spike_pct": -5.5,
         "flow_bias": "OUTFLOW",
         "flow_bias_display": "Capital Outflow"
       },
@@ -2244,7 +2379,7 @@
           "delivery_spike_pct": 7.4,
           "above_20_ema": true,
           "above_50_ema": true,
-          "rs_20d": 15.0
+          "rs_20d": 13.62
         },
         {
           "symbol": "STARHEALTH",
@@ -2256,7 +2391,7 @@
           "delivery_spike_pct": 14.9,
           "above_20_ema": true,
           "above_50_ema": true,
-          "rs_20d": 13.78
+          "rs_20d": 12.4
         },
         {
           "symbol": "POLICYBZR",
@@ -2268,7 +2403,7 @@
           "delivery_spike_pct": 15.4,
           "above_20_ema": true,
           "above_50_ema": true,
-          "rs_20d": 13.24
+          "rs_20d": 11.86
         },
         {
           "symbol": "MCX",
@@ -2280,7 +2415,7 @@
           "delivery_spike_pct": 16.0,
           "above_20_ema": true,
           "above_50_ema": true,
-          "rs_20d": 12.6
+          "rs_20d": 11.22
         },
         {
           "symbol": "GROWW",
@@ -2292,7 +2427,7 @@
           "delivery_spike_pct": 13.9,
           "above_20_ema": true,
           "above_50_ema": true,
-          "rs_20d": 9.67
+          "rs_20d": 8.29
         }
       ],
       "laggards": [
@@ -2306,7 +2441,7 @@
           "delivery_spike_pct": -23.9,
           "above_20_ema": false,
           "above_50_ema": false,
-          "rs_20d": -20.15
+          "rs_20d": -21.53
         },
         {
           "symbol": "CGCL",
@@ -2318,7 +2453,7 @@
           "delivery_spike_pct": 2.1,
           "above_20_ema": false,
           "above_50_ema": false,
-          "rs_20d": -13.51
+          "rs_20d": -14.89
         },
         {
           "symbol": "IIFL",
@@ -2330,10 +2465,10 @@
           "delivery_spike_pct": -50.1,
           "above_20_ema": false,
           "above_50_ema": false,
-          "rs_20d": -26.87
+          "rs_20d": -28.25
         }
       ],
-      "rank": 17
+      "rank": 18
     },
     {
       "sector": "Media Entertainment & Publication",
@@ -2357,14 +2492,14 @@
         "return_1d": -2.11,
         "return_5d": -3.01,
         "return_20d": -9.5,
-        "rs_1d": -1.46,
-        "rs_5d": -1.59,
-        "rs_20d": -8.58,
-        "delivery_weighted_return_1d": -1.92,
-        "total_turnover_cr": 343.45,
-        "delivery_turnover_cr": 160.69,
-        "avg_delivery_pct": 43.7,
-        "delivery_spike_pct": 44.0,
+        "rs_1d": -1.73,
+        "rs_5d": -1.33,
+        "rs_20d": -9.96,
+        "delivery_weighted_return_1d": -1.94,
+        "total_turnover_cr": 343.43,
+        "delivery_turnover_cr": 163.89,
+        "avg_delivery_pct": 44.0,
+        "delivery_spike_pct": 47.4,
         "flow_bias": "DISTRIBUTION",
         "flow_bias_display": "Heavy Distribution"
       },
@@ -2379,7 +2514,7 @@
           "delivery_spike_pct": 190.7,
           "above_20_ema": true,
           "above_50_ema": false,
-          "rs_20d": 5.32
+          "rs_20d": 3.94
         },
         {
           "symbol": "PVRINOX",
@@ -2391,7 +2526,7 @@
           "delivery_spike_pct": 6.9,
           "above_20_ema": false,
           "above_50_ema": true,
-          "rs_20d": -2.55
+          "rs_20d": -3.93
         },
         {
           "symbol": "SAREGAMA",
@@ -2403,19 +2538,19 @@
           "delivery_spike_pct": 3.2,
           "above_20_ema": false,
           "above_50_ema": false,
-          "rs_20d": -13.41
+          "rs_20d": -14.79
         },
         {
           "symbol": "ZEEL",
           "name": "Zee Entertainment Enterprises Ltd.",
           "close": 59.91,
           "change_pct": -2.78,
-          "delivery_turnover_cr": 26.11,
-          "delivery_pct": 43.8,
-          "delivery_spike_pct": 8.4,
+          "delivery_turnover_cr": 29.31,
+          "delivery_pct": 45.3,
+          "delivery_spike_pct": 13.3,
           "above_20_ema": false,
           "above_50_ema": false,
-          "rs_20d": -15.45
+          "rs_20d": -16.83
         },
         {
           "symbol": "SUNTV",
@@ -2427,7 +2562,7 @@
           "delivery_spike_pct": -8.7,
           "above_20_ema": false,
           "above_50_ema": false,
-          "rs_20d": -16.81
+          "rs_20d": -18.19
         }
       ],
       "laggards": [
@@ -2441,19 +2576,19 @@
           "delivery_spike_pct": 3.2,
           "above_20_ema": false,
           "above_50_ema": false,
-          "rs_20d": -13.41
+          "rs_20d": -14.79
         },
         {
           "symbol": "ZEEL",
           "name": "Zee Entertainment Enterprises Ltd.",
           "close": 59.91,
           "change_pct": -2.78,
-          "delivery_turnover_cr": 26.11,
-          "delivery_pct": 43.8,
-          "delivery_spike_pct": 8.4,
+          "delivery_turnover_cr": 29.31,
+          "delivery_pct": 45.3,
+          "delivery_spike_pct": 13.3,
           "above_20_ema": false,
           "above_50_ema": false,
-          "rs_20d": -15.45
+          "rs_20d": -16.83
         },
         {
           "symbol": "SUNTV",
@@ -2465,142 +2600,7 @@
           "delivery_spike_pct": -8.7,
           "above_20_ema": false,
           "above_50_ema": false,
-          "rs_20d": -16.81
-        }
-      ],
-      "rank": 18
-    },
-    {
-      "sector": "Construction Materials",
-      "display_name": "Cement & Materials",
-      "total_score": 18.0,
-      "grade": "Lagging",
-      "status": "LAGGING",
-      "quadrant": "Lagging",
-      "pillar_scores": {
-        "rs_score": 4.0,
-        "breadth_score": 4.0,
-        "flow_score": 10.0
-      },
-      "metrics": {
-        "stocks_count": 11,
-        "advances": 2,
-        "declines": 9,
-        "ad_ratio": 0.22,
-        "pct_above_20_ema": 0.0,
-        "pct_above_50_ema": 0.0,
-        "return_1d": -0.85,
-        "return_5d": -4.78,
-        "return_20d": -10.86,
-        "rs_1d": -0.2,
-        "rs_5d": -3.36,
-        "rs_20d": -9.94,
-        "delivery_weighted_return_1d": -0.77,
-        "total_turnover_cr": 637.12,
-        "delivery_turnover_cr": 342.07,
-        "avg_delivery_pct": 51.8,
-        "delivery_spike_pct": -4.8,
-        "flow_bias": "OUTFLOW",
-        "flow_bias_display": "Capital Outflow"
-      },
-      "leaders": [
-        {
-          "symbol": "GRASIM",
-          "name": "Grasim Industries Ltd.",
-          "close": 3061.5,
-          "change_pct": -1.55,
-          "delivery_turnover_cr": 80.77,
-          "delivery_pct": 59.0,
-          "delivery_spike_pct": 6.4,
-          "above_20_ema": false,
-          "above_50_ema": false,
-          "rs_20d": 0.47
-        },
-        {
-          "symbol": "JSWCEMENT",
-          "name": "JSW Cement Ltd.",
-          "close": 121.99,
-          "change_pct": -1.29,
-          "delivery_turnover_cr": 1.94,
-          "delivery_pct": 50.7,
-          "delivery_spike_pct": 12.4,
-          "above_20_ema": false,
-          "above_50_ema": false,
-          "rs_20d": -2.06
-        },
-        {
-          "symbol": "NUVOCO",
-          "name": "Nuvoco Vistas Corporation Ltd.",
-          "close": 335.2,
-          "change_pct": 1.41,
-          "delivery_turnover_cr": 4.94,
-          "delivery_pct": 47.1,
-          "delivery_spike_pct": 1.6,
-          "above_20_ema": false,
-          "above_50_ema": false,
-          "rs_20d": -4.96
-        },
-        {
-          "symbol": "ULTRACEMCO",
-          "name": "UltraTech Cement Ltd.",
-          "close": 11844.0,
-          "change_pct": 0.46,
-          "delivery_turnover_cr": 82.66,
-          "delivery_pct": 53.6,
-          "delivery_spike_pct": -2.1,
-          "above_20_ema": false,
-          "above_50_ema": false,
-          "rs_20d": -5.45
-        },
-        {
-          "symbol": "JKCEMENT",
-          "name": "J.K. Cement Ltd.",
-          "close": 4975.0,
-          "change_pct": -0.21,
-          "delivery_turnover_cr": 4.77,
-          "delivery_pct": 48.2,
-          "delivery_spike_pct": -4.0,
-          "above_20_ema": false,
-          "above_50_ema": false,
-          "rs_20d": -7.61
-        }
-      ],
-      "laggards": [
-        {
-          "symbol": "AMBUJACEM",
-          "name": "Ambuja Cements Ltd.",
-          "close": 323.7,
-          "change_pct": -0.17,
-          "delivery_turnover_cr": 59.62,
-          "delivery_pct": 43.3,
-          "delivery_spike_pct": -11.3,
-          "above_20_ema": false,
-          "above_50_ema": false,
-          "rs_20d": -16.49
-        },
-        {
-          "symbol": "ACC",
-          "name": "ACC Ltd.",
-          "close": 1029.5,
-          "change_pct": -1.99,
-          "delivery_turnover_cr": 54.44,
-          "delivery_pct": 66.9,
-          "delivery_spike_pct": 19.9,
-          "above_20_ema": false,
-          "above_50_ema": false,
-          "rs_20d": -17.1
-        },
-        {
-          "symbol": "INDIACEM",
-          "name": "India Cements Ltd.",
-          "close": 256.1,
-          "change_pct": -1.9,
-          "delivery_turnover_cr": 2.16,
-          "delivery_pct": 38.7,
-          "delivery_spike_pct": -6.1,
-          "above_20_ema": false,
-          "above_50_ema": false,
-          "rs_20d": -19.21
+          "rs_20d": -18.19
         }
       ],
       "rank": 19
@@ -2627,9 +2627,9 @@
         "return_1d": -0.81,
         "return_5d": -3.95,
         "return_20d": -3.73,
-        "rs_1d": -0.16,
-        "rs_5d": -2.53,
-        "rs_20d": -2.81,
+        "rs_1d": -0.43,
+        "rs_5d": -2.27,
+        "rs_20d": -4.19,
         "delivery_weighted_return_1d": -0.96,
         "total_turnover_cr": 15.92,
         "delivery_turnover_cr": 8.34,
@@ -2649,7 +2649,7 @@
           "delivery_spike_pct": 24.5,
           "above_20_ema": false,
           "above_50_ema": false,
-          "rs_20d": -0.92
+          "rs_20d": -2.3
         },
         {
           "symbol": "3MINDIA",
@@ -2661,7 +2661,7 @@
           "delivery_spike_pct": -6.8,
           "above_20_ema": false,
           "above_50_ema": false,
-          "rs_20d": -0.89
+          "rs_20d": -2.27
         },
         {
           "symbol": "DCMSHRIRAM",
@@ -2673,7 +2673,7 @@
           "delivery_spike_pct": 7.5,
           "above_20_ema": false,
           "above_50_ema": false,
-          "rs_20d": -6.63
+          "rs_20d": -8.01
         }
       ],
       "laggards": [
@@ -2687,7 +2687,7 @@
           "delivery_spike_pct": 24.5,
           "above_20_ema": false,
           "above_50_ema": false,
-          "rs_20d": -0.92
+          "rs_20d": -2.3
         },
         {
           "symbol": "3MINDIA",
@@ -2699,7 +2699,7 @@
           "delivery_spike_pct": -6.8,
           "above_20_ema": false,
           "above_50_ema": false,
-          "rs_20d": -0.89
+          "rs_20d": -2.27
         },
         {
           "symbol": "DCMSHRIRAM",
@@ -2711,7 +2711,7 @@
           "delivery_spike_pct": 7.5,
           "above_20_ema": false,
           "above_50_ema": false,
-          "rs_20d": -6.63
+          "rs_20d": -8.01
         }
       ],
       "rank": 20
