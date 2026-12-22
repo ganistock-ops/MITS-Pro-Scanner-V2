@@ -44,6 +44,18 @@ jobs:
           test -f data/strategy_backtest_data.json || (echo "ERROR: Missing data/strategy_backtest_data.json" && exit 1)
           FILE_SIZE=$(wc -c < data/strategy_backtest_data.json)
           echo "Generated strategy_backtest_data.json ($FILE_SIZE bytes)"
+          python - <<'EOF'
+          import json
+          with open("data/strategy_backtest_data.json", "r", encoding="utf-8") as f:
+              d = json.load(f)
+          m = d["metadata"]
+          s = d["setups"]
+          print("Verified metadata:", m)
+          assert len(s) == 12, f"Expected 12 setups, got {len(s)}"
+          assert m["universe_size"] >= 450, f"Universe too small: {m['universe_size']}"
+          max_d = max(tr["d"] for v in s.values() for tr in v.get("trades", []))
+          print("Latest trade date:", max_d)
+          EOF
           if [ "$FILE_SIZE" -gt 35840 ]; then
             echo "WARNING: File size exceeds 35 KB limit"
           fi

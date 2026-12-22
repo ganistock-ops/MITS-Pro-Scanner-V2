@@ -28,6 +28,7 @@ import os
 import sys
 import json
 import time
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 from datetime import datetime
 from typing import Dict, Any, List, Optional, Tuple
@@ -60,22 +61,272 @@ SETUPS = [
 ]
 
 
-def load_dataset() -> Tuple[Dict[str, Dict[str, Any]], Dict[str, Any]]:
-    """Loads 1-year OHLCV parquet and precomputes vector technical indicators."""
-    if not PARQUET_PATH.exists():
-        raise FileNotFoundError(f"Missing historical OHLCV data at {PARQUET_PATH}")
-    
+REQUIRED_OHLCV_COLS = ["Symbol", "Date", "Open", "High", "Low", "Close", "Volume"]
+MIN_SYMBOL_COVERAGE_RATIO = 0.90
+MIN_TRADING_DATES = 200
+MIN_BARS_PER_SYMBOL = 40
+
+
+def normalize_ohlcv_frame(df: pd.DataFrame, symbol: str) -> Optional[pd.DataFrame]:
+    """Normalizes a single-symbol OHLCV DataFrame to the canonical schema."""
+    if df is None or df.empty:
+        return None
+
+    frame = df.copy()
+    if isinstance(frame.columns, pd.MultiIndex):
+        lvl0 = [str(x) for x in frame.columns.get_level_values(0)]
+        lvl1 = [str(x) for x in frame.columns.get_level_values(1)]
+        ohlcv_names = {"Open", "High", "Low", "Close", "Volume", "Adj Close"}
+        if any(c in ohlcv_names for c in lvl0):
+            frame.columns = frame.columns.get_level_values(0)
+        elif any(c in ohlcv_names for c in lvl1):
+            frame.columns = frame.columns.get_level_values(1)
+        else:
+            return None
+
+    # Deduplicate any duplicate column names after flattening MultiIndex
+    frame = frame.loc[:, ~frame.columns.duplicated()]
+
+    if "Date" not in frame.columns:
+        frame = frame.reset_index()
+        if "Date" not in frame.columns:
+            first_col = frame.columns[0]
+            if str(first_col).lower() in ("index", "datetime", "date"):
+                frame = frame.rename(columns={first_col: "Date"})
+
+    for col in ["Date", "Open", "High", "Low", "Close", "Volume"]:
+        if col not in frame.columns:
+            return None
+
+    out = frame[["Date", "Open", "High", "Low", "Close", "Volume"]].copy()
+    out["Date"] = pd.to_datetime(out["Date"], errors="coerce")
+    if getattr(out["Date"].dt, "tz", None) is not None:
+        out["Date"] = out["Date"].dt.tz_convert(None)
+    out["Date"] = out["Date"].dt.normalize()
+
+    for col in ["Open", "High", "Low", "Close", "Volume"]:
+        out[col] = pd.to_numeric(out[col], errors="coerce")
+
+    out = out.dropna(subset=["Date", "Open", "High", "Low", "Close"])
+    out = out[(out["Close"] > 0) & (out["Open"] > 0) & (out["High"] > 0) & (out["Low"] > 0)]
+    out["Volume"] = out["Volume"].fillna(0.0)
+    out["Symbol"] = str(symbol)
+
+    out = out[REQUIRED_OHLCV_COLS]
+    out = out.drop_duplicates(subset=["Symbol", "Date"], keep="last")
+    out = out.sort_values("Date").reset_index(drop=True)
+
+    if len(out) < MIN_BARS_PER_SYMBOL:
+        return None
+    return out
+
+
+def validate_ohlcv_dataset(
+    df_all: pd.DataFrame,
+    expected_symbols: Optional[List[str]] = None,
+    source_label: str = "dataset"
+) -> pd.DataFrame:
+    """Validates schema, dates, duplicates, and universe coverage before backtesting."""
+    if df_all is None or df_all.empty:
+        raise ValueError(f"Empty OHLCV data received from {source_label}.")
+
+    missing_cols = [c for c in REQUIRED_OHLCV_COLS if c not in df_all.columns]
+    if missing_cols:
+        raise ValueError(f"Missing required OHLCV columns in {source_label}: {missing_cols}")
+
+    df = df_all[REQUIRED_OHLCV_COLS].copy()
+    df["Date"] = pd.to_datetime(df["Date"], errors="coerce")
+    if getattr(df["Date"].dt, "tz", None) is not None:
+        df["Date"] = df["Date"].dt.tz_convert(None)
+    df["Date"] = df["Date"].dt.normalize()
+
+    for col in ["Open", "High", "Low", "Close", "Volume"]:
+        df[col] = pd.to_numeric(df[col], errors="coerce")
+
+    df = df.dropna(subset=["Symbol", "Date", "Open", "High", "Low", "Close"])
+    df = df[(df["Close"] > 0) & (df["Open"] > 0) & (df["High"] > 0) & (df["Low"] > 0)]
+    df["Volume"] = df["Volume"].fillna(0.0)
+    df["Symbol"] = df["Symbol"].astype(str)
+
+    dup_count = int(df.duplicated(subset=["Symbol", "Date"]).sum())
+    if dup_count > 0:
+        print(f"[WARN] Removed {dup_count} duplicate (Symbol, Date) rows from {source_label}.")
+        df = df.drop_duplicates(subset=["Symbol", "Date"], keep="last")
+
+    df = df.sort_values(["Symbol", "Date"]).reset_index(drop=True)
+
+    unique_syms = set(df["Symbol"].unique())
+    unique_dates = int(df["Date"].nunique())
+    if unique_dates < MIN_TRADING_DATES:
+        raise RuntimeError(
+            f"Insufficient historical coverage in {source_label}: "
+            f"only {unique_dates} unique trading dates (minimum required: {MIN_TRADING_DATES})."
+        )
+
+    if expected_symbols:
+        expected_set = set(expected_symbols)
+        present_expected = unique_syms & expected_set
+        min_required = int(len(expected_set) * MIN_SYMBOL_COVERAGE_RATIO)
+        missing_syms = sorted(expected_set - unique_syms)
+        if missing_syms:
+            preview = ", ".join(missing_syms[:25])
+            suffix = f" ... (+{len(missing_syms) - 25} more)" if len(missing_syms) > 25 else ""
+            print(f"[WARN] Missing {len(missing_syms)}/{len(expected_set)} symbols from {source_label}: {preview}{suffix}")
+        if len(present_expected) < min_required:
+            raise RuntimeError(
+                f"Incomplete universe download from {source_label}: "
+                f"received {len(present_expected)}/{len(expected_set)} expected symbols "
+                f"(minimum required: {min_required}). Missing: {', '.join(missing_syms[:25])}"
+            )
+
+    min_dt = df["Date"].min().strftime("%Y-%m-%d")
+    max_dt = df["Date"].max().strftime("%Y-%m-%d")
+    print(f"Validated {source_label}: {len(df):,} rows | {len(unique_syms)} symbols | {unique_dates} dates ({min_dt} to {max_dt}).")
+    return df
+
+
+def download_ohlcv_from_yfinance(symbols_list: List[Dict[str, Any]]) -> pd.DataFrame:
+    """Downloads 1-year daily OHLCV via yfinance using batching and retries."""
+    if not symbols_list:
+        raise RuntimeError(f"Symbol universe is empty at {SYMBOLS_PATH}.")
+
+    try:
+        import yfinance as yf
+    except ImportError as exc:
+        raise RuntimeError(
+            "Local Parquet cache is missing and 'yfinance' is not installed to download historical OHLCV data."
+        ) from exc
+
     t0 = time.time()
-    df_all = pd.read_parquet(PARQUET_PATH)
-    df_all['Date'] = pd.to_datetime(df_all['Date'])
-    df_all = df_all.sort_values(['Symbol', 'Date']).reset_index(drop=True)
-    
-    symbol_meta = {}
+    print(f"Local Parquet cache not found. Downloading 1-year daily OHLCV from yfinance for {len(symbols_list)} symbols...")
+
+    stock_frames: Dict[str, pd.DataFrame] = {}
+    failed_reasons: Dict[str, str] = {}
+    batch_size = 50
+
+    for i in range(0, len(symbols_list), batch_size):
+        chunk = symbols_list[i : i + batch_size]
+        ticker_map = {(s.get("yfinance") or f"{s['symbol']}.NS"): s for s in chunk}
+        ticker_list = list(ticker_map.keys())
+        try:
+            batch_df = yf.download(
+                ticker_list,
+                period="1y",
+                group_by="ticker",
+                progress=False,
+                threads=True,
+            )
+            if batch_df is None or batch_df.empty:
+                for item in chunk:
+                    failed_reasons[item["symbol"]] = "empty batch response"
+                continue
+
+            for t_str, item in ticker_map.items():
+                sym = item["symbol"]
+                sub = None
+                try:
+                    if isinstance(batch_df.columns, pd.MultiIndex):
+                        if t_str in batch_df.columns.get_level_values(0):
+                            sub = batch_df[t_str]
+                        elif t_str in batch_df.columns.get_level_values(1):
+                            sub = batch_df.xs(t_str, axis=1, level=1)
+                    elif len(ticker_list) == 1:
+                        sub = batch_df
+                    norm = normalize_ohlcv_frame(sub, sym)
+                    if norm is not None:
+                        stock_frames[sym] = norm
+                    else:
+                        failed_reasons[sym] = "empty or insufficient bars in batch"
+                except Exception as exc:
+                    failed_reasons[sym] = f"batch parse error: {exc}"
+        except Exception as exc:
+            print(f"[WARN] yfinance batch download failed for chunk starting at index {i}: {exc}")
+            for item in chunk:
+                failed_reasons[item["symbol"]] = f"batch error: {exc}"
+
+    missed_symbols = [s for s in symbols_list if s["symbol"] not in stock_frames]
+    if missed_symbols:
+        print(f"Retrying {len(missed_symbols)} missing/failed symbols individually (up to 2 attempts)...")
+
+        def fetch_single(item: Dict[str, Any]) -> Tuple[str, Optional[pd.DataFrame], str]:
+            sym = item["symbol"]
+            ticker = item.get("yfinance") or f"{sym}.NS"
+            last_err = "empty response"
+            for attempt in range(2):
+                try:
+                    df_single = yf.download(ticker, period="1y", progress=False)
+                    norm = normalize_ohlcv_frame(df_single, sym)
+                    if norm is not None:
+                        return sym, norm, ""
+                    last_err = "empty or insufficient bars"
+                except Exception as exc:
+                    last_err = str(exc)
+                if attempt == 0:
+                    time.sleep(1.0)
+            return sym, None, last_err
+
+        with ThreadPoolExecutor(max_workers=5) as executor:
+            futs = [executor.submit(fetch_single, it) for it in missed_symbols]
+            for fut in as_completed(futs):
+                sym, norm, err = fut.result()
+                if norm is not None:
+                    stock_frames[sym] = norm
+                    failed_reasons.pop(sym, None)
+                else:
+                    failed_reasons[sym] = err
+
+    expected_syms = [s["symbol"] for s in symbols_list]
+    if not stock_frames:
+        sample_errs = "; ".join(f"{k}: {v}" for k, v in list(failed_reasons.items())[:10])
+        raise RuntimeError(
+            f"yfinance returned zero valid OHLCV datasets for {len(expected_syms)} symbols. Sample errors: {sample_errs}"
+        )
+
+    df_combined = pd.concat(stock_frames.values(), ignore_index=True)
+    df_valid = validate_ohlcv_dataset(df_combined, expected_symbols=expected_syms, source_label="yfinance_1y")
+
+    if failed_reasons:
+        preview = ", ".join(f"{k} ({v})" for k, v in list(failed_reasons.items())[:10])
+        print(f"[INFO] Unrecovered symbols after retry ({len(failed_reasons)}): {preview}")
+
+    print(f"yfinance download completed in {time.time() - t0:.2f}s.")
+    return df_valid
+
+
+def load_dataset() -> Tuple[Dict[str, Dict[str, Any]], Dict[str, Any]]:
+    """Loads 1-year OHLCV from local parquet cache, falling back to live yfinance download."""
+    t0 = time.time()
+
+    symbols_list: List[Dict[str, Any]] = []
+    symbol_meta: Dict[str, Any] = {}
     if SYMBOLS_PATH.exists():
         with open(SYMBOLS_PATH, "r", encoding="utf-8") as f:
             syms_data = json.load(f)
-            symbol_meta = {s["symbol"]: s for s in syms_data.get("symbols", [])}
-            
+            symbols_list = syms_data.get("symbols", [])
+            symbol_meta = {s["symbol"]: s for s in symbols_list}
+
+    df_all: Optional[pd.DataFrame] = None
+    expected_syms = [s["symbol"] for s in symbols_list] if symbols_list else None
+
+    if PARQUET_PATH.exists():
+        try:
+            raw_df = pd.read_parquet(PARQUET_PATH)
+            df_all = validate_ohlcv_dataset(
+                raw_df,
+                expected_symbols=expected_syms,
+                source_label=str(PARQUET_PATH),
+            )
+        except Exception as exc:
+            print(f"[WARN] Local parquet cache at {PARQUET_PATH} failed validation ({exc}); falling back to yfinance.")
+            df_all = None
+
+    if df_all is None:
+        if not symbols_list:
+            raise FileNotFoundError(
+                f"Missing both historical OHLCV parquet ({PARQUET_PATH}) and symbol universe ({SYMBOLS_PATH})."
+            )
+        df_all = download_ohlcv_from_yfinance(symbols_list)
+
     grouped = {s: g.reset_index(drop=True) for s, g in df_all.groupby('Symbol')}
     
     stock_data = {}
@@ -419,12 +670,21 @@ def generate_backtest_suite() -> Dict[str, Any]:
     """Generates the full commercial backtest database across all 12 setups and exports static JSON."""
     stock_data, symbol_meta = load_dataset()
     
+    all_min_dates = [sd['d'][0] for sd in stock_data.values() if sd.get('n', 0) > 0]
+    all_max_dates = [sd['d'][-1] for sd in stock_data.values() if sd.get('n', 0) > 0]
+    if all_min_dates and all_max_dates:
+        min_label = datetime.strptime(min(all_min_dates), "%Y-%m-%d").strftime("%b %Y")
+        max_label = datetime.strptime(max(all_max_dates), "%Y-%m-%d").strftime("%b %Y")
+        period_label = f"1 Year Daily OHLCV ({min_label} - {max_label})"
+    else:
+        period_label = "1 Year Daily OHLCV"
+
     t_start = time.time()
     output_data = {
         "metadata": {
             "generated_at": datetime.now().isoformat(),
             "universe_size": len(stock_data),
-            "period": "1 Year Daily OHLCV (Nov 2025 - Nov 2026)",
+            "period": period_label,
             "model": "Commercial Forward Holding & Peak Momentum Model",
             "entry_anchor": "Support 1 Buffer Retest (±0.8%) on T+1/T+2",
             "horizons": "10D (Short-term Swing), 1M / 30D (Positional Swing), 3M / 63D (Multi-month Positional)",
