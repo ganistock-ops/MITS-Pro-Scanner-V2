@@ -1,73 +1,73 @@
 {
-  "scan_timestamp": "2026-12-31T17:41:13.951667+05:30",
+  "scan_timestamp": "2027-01-01T17:55:08.495104+05:30",
   "market_status": "CLOSED",
-  "last_session_date": "2026-12-31",
-  "session_date_display": "31-Dec-2026",
+  "last_session_date": "2027-01-01",
+  "session_date_display": "01-Jan-2027",
   "indices": {
     "NIFTY_50": {
       "name": "NIFTY 50",
-      "price": 25309.9,
-      "change": 231.25,
-      "change_pct": 0.92,
+      "price": 25275.5,
+      "change": -34.4,
+      "change_pct": -0.14,
       "trend": "DEFENSIVE",
       "above_ema20": false,
-      "ema_20": 25459.61
+      "ema_20": 25442.08
     },
     "BANKNIFTY": {
       "name": "BANK NIFTY",
-      "price": 62959.55,
-      "change": 306.1,
-      "change_pct": 0.49,
-      "trend": "BULLISH"
+      "price": 62838.0,
+      "change": -121.55,
+      "change_pct": -0.19,
+      "trend": "DEFENSIVE"
     },
     "INDIA_VIX": {
       "name": "INDIA VIX",
-      "price": 13.39,
-      "change": -0.0,
-      "change_pct": -0.0,
+      "price": 13.36,
+      "change": -0.01,
+      "change_pct": -0.07,
       "trend": "MODERATE_VOLATILITY"
     }
   },
   "market_breadth": {
-    "advances": 360,
-    "declines": 136,
-    "unchanged": 4,
-    "ratio": "2.65:1",
-    "institutional_bias": "STRONG ACCUMULATION",
-    "bias_color": "gold",
+    "advances": 245,
+    "declines": 249,
+    "unchanged": 6,
+    "ratio": "0.98:1",
+    "institutional_bias": "DEFENSIVE / SELECTIVE ACCUMULATION",
+    "bias_color": "amber",
     "total_scanned": 500,
-    "high_momentum_count": 163,
-    "pro_alerts_count": 77
+    "high_momentum_count": 83,
+    "pro_alerts_count": 88
   },
   "sector_matrix": [
     {
       "sector": "Healthcare",
-      "performance": "+0.48%",
-      "bias": "SELECTIVE_ACCUMULATION"
+      "performance": "-0.04%",
+      "bias": "CONSOLIDATING"
     },
     {
       "sector": "Banking & Fin",
-      "performance": "+0.96%",
+      "performance": "+0.33%",
       "bias": "SELECTIVE_ACCUMULATION"
     },
     {
       "sector": "IT & Tech",
-      "performance": "+1.31%",
-      "bias": "STRONG_ACCUMULATION"
+      "performance": "-0.03%",
+      "bias": "CONSOLIDATING"
     },
     {
       "sector": "Metals & Mining",
-      "performance": "+2.51%",
-      "bias": "STRONG_ACCUMULATION"
+      "performance": "-0.55%",
+      "bias": "CONSOLIDATING"
     },
     {
       "sector": "Auto & Mobility",
-      "performance": "+0.87%",
+      "performance": "+0.44%",
       "bias": "SELECTIVE_ACCUMULATION"
     }
   ],
   "sector_rotation": {
-    "updated_at": "2026-12-31T12:11:41.175736",
+    "updated_at": "2027-01-01T12:25:40.718794",
     "session_date": "2026-12-31",
     "session_date_display": "31-Dec-2026",
     "sectors_analyzed": 20,
@@ -76,9 +76,9 @@
         "sector": "Capital Goods",
         "display_name": "Capital Goods",
         "avg_change_pct": 1.41,
-        "flow_score": 1.36,
+        "flow_score": 1.5,
         "delivery_turnover_cr": 3465.8,
-        "delivery_spike_pct": -3.2,
+        "delivery_spike_pct": 6.5,
         "avg_delivery_pct": 39.0,
         "bias": "MILD_INFLOW",
         "bias_display": "Selective Inflow",
@@ -91,30 +91,12 @@
         ]
       },
       {
-        "sector": "Metals & Mining",
-        "display_name": "Metals & Mining",
-        "avg_change_pct": 2.51,
-        "flow_score": 1.35,
-        "delivery_turnover_cr": 1327.5,
-        "delivery_spike_pct": -46.3,
-        "avg_delivery_pct": 37.1,
-        "bias": "MILD_INFLOW",
-        "bias_display": "Selective Inflow",
-        "stocks_count": 18,
-        "advances": 15,
-        "declines": 3,
-        "leaders": [
-          "HINDCOPPER",
-          "VEDL"
-        ]
-      },
-      {
         "sector": "Fast Moving Consumer Goods",
         "display_name": "FMCG",
         "avg_change_pct": 1.93,
-        "flow_score": 1.31,
+        "flow_score": 1.47,
         "delivery_turnover_cr": 943.1,
-        "delivery_spike_pct": -32.0,
+        "delivery_spike_pct": -23.5,
         "avg_delivery_pct": 48.9,
         "bias": "MILD_INFLOW",
         "bias_display": "Selective Inflow",
@@ -125,6 +107,24 @@
           "PATANJALI",
           "BALRAMCHIN"
         ]
+      },
+      {
+        "sector": "Metals & Mining",
+        "display_name": "Metals & Mining",
+        "avg_change_pct": 2.51,
+        "flow_score": 1.47,
+        "delivery_turnover_cr": 1327.5,
+        "delivery_spike_pct": -41.3,
+        "avg_delivery_pct": 37.1,
+        "bias": "MILD_INFLOW",
+        "bias_display": "Selective Inflow",
+        "stocks_count": 18,
+        "advances": 15,
+        "declines": 3,
+        "leaders": [
+          "HINDCOPPER",
+          "VEDL"
+        ]
       }
     ],
     "top_outflows": [
@@ -132,9 +132,9 @@
         "sector": "Construction Materials",
         "display_name": "Cement & Materials",
         "avg_change_pct": -0.14,
-        "flow_score": -0.15,
+        "flow_score": -0.16,
         "delivery_turnover_cr": 486.9,
-        "delivery_spike_pct": 9.0,
+        "delivery_spike_pct": 15.2,
         "avg_delivery_pct": 50.0,
         "bias": "MILD_OUTFLOW",
         "bias_display": "Selective Outflow",
@@ -152,7 +152,7 @@
         "avg_change_pct": 0.03,
         "flow_score": 0.02,
         "delivery_turnover_cr": 607.0,
-        "delivery_spike_pct": -40.5,
+        "delivery_spike_pct": -33.9,
         "avg_delivery_pct": 37.8,
         "bias": "MILD_INFLOW",
         "bias_display": "Selective Inflow",
@@ -165,21 +165,21 @@
         ]
       },
       {
-        "sector": "Healthcare",
-        "display_name": "Healthcare & Pharma",
-        "avg_change_pct": 0.48,
-        "flow_score": 0.37,
-        "delivery_turnover_cr": 2945.3,
-        "delivery_spike_pct": -22.1,
-        "avg_delivery_pct": 52.7,
+        "sector": "Textiles",
+        "display_name": "Textiles",
+        "avg_change_pct": 0.36,
+        "flow_score": 0.39,
+        "delivery_turnover_cr": 95.5,
+        "delivery_spike_pct": 8.8,
+        "avg_delivery_pct": 46.6,
         "bias": "MILD_INFLOW",
         "bias_display": "Selective Inflow",
-        "stocks_count": 48,
-        "advances": 27,
-        "declines": 21,
+        "stocks_count": 5,
+        "advances": 3,
+        "declines": 2,
         "leaders": [
-          "NH",
-          "ONESOURCE"
+          "VTL",
+          "KPRMILL"
         ]
       }
     ],
@@ -188,9 +188,9 @@
         "sector": "Capital Goods",
         "display_name": "Capital Goods",
         "avg_change_pct": 1.41,
-        "flow_score": 1.36,
+        "flow_score": 1.5,
         "delivery_turnover_cr": 3465.8,
-        "delivery_spike_pct": -3.2,
+        "delivery_spike_pct": 6.5,
         "avg_delivery_pct": 39.0,
         "bias": "MILD_INFLOW",
         "bias_display": "Selective Inflow",
@@ -203,30 +203,12 @@
         ]
       },
       {
-        "sector": "Metals & Mining",
-        "display_name": "Metals & Mining",
-        "avg_change_pct": 2.51,
-        "flow_score": 1.35,
-        "delivery_turnover_cr": 1327.5,
-        "delivery_spike_pct": -46.3,
-        "avg_delivery_pct": 37.1,
-        "bias": "MILD_INFLOW",
-        "bias_display": "Selective Inflow",
-        "stocks_count": 18,
-        "advances": 15,
-        "declines": 3,
-        "leaders": [
-          "HINDCOPPER",
-          "VEDL"
-        ]
-      },
-      {
         "sector": "Fast Moving Consumer Goods",
         "display_name": "FMCG",
         "avg_change_pct": 1.93,
-        "flow_score": 1.31,
+        "flow_score": 1.47,
         "delivery_turnover_cr": 943.1,
-        "delivery_spike_pct": -32.0,
+        "delivery_spike_pct": -23.5,
         "avg_delivery_pct": 48.9,
         "bias": "MILD_INFLOW",
         "bias_display": "Selective Inflow",
@@ -239,30 +221,30 @@
         ]
       },
       {
-        "sector": "Power",
-        "display_name": "Power & Energy",
-        "avg_change_pct": 1.15,
-        "flow_score": 1.01,
-        "delivery_turnover_cr": 856.6,
-        "delivery_spike_pct": -12.3,
-        "avg_delivery_pct": 44.5,
+        "sector": "Metals & Mining",
+        "display_name": "Metals & Mining",
+        "avg_change_pct": 2.51,
+        "flow_score": 1.47,
+        "delivery_turnover_cr": 1327.5,
+        "delivery_spike_pct": -41.3,
+        "avg_delivery_pct": 37.1,
         "bias": "MILD_INFLOW",
         "bias_display": "Selective Inflow",
-        "stocks_count": 17,
-        "advances": 12,
-        "declines": 5,
+        "stocks_count": 18,
+        "advances": 15,
+        "declines": 3,
         "leaders": [
-          "TORNTPOWER",
-          "ADANIPOWER"
+          "HINDCOPPER",
+          "VEDL"
         ]
       },
       {
         "sector": "Realty",
         "display_name": "Realty",
         "avg_change_pct": 1.77,
-        "flow_score": 0.99,
+        "flow_score": 1.2,
         "delivery_turnover_cr": 303.2,
-        "delivery_spike_pct": -43.8,
+        "delivery_spike_pct": -32.1,
         "avg_delivery_pct": 40.1,
         "bias": "MILD_INFLOW",
         "bias_display": "Selective Inflow",
@@ -275,30 +257,30 @@
         ]
       },
       {
-        "sector": "Information Technology",
-        "display_name": "IT & Tech",
-        "avg_change_pct": 1.09,
-        "flow_score": 0.93,
-        "delivery_turnover_cr": 1529.9,
-        "delivery_spike_pct": -15.1,
-        "avg_delivery_pct": 44.8,
+        "sector": "Power",
+        "display_name": "Power & Energy",
+        "avg_change_pct": 1.15,
+        "flow_score": 1.11,
+        "delivery_turnover_cr": 856.6,
+        "delivery_spike_pct": -3.7,
+        "avg_delivery_pct": 44.5,
         "bias": "MILD_INFLOW",
         "bias_display": "Selective Inflow",
-        "stocks_count": 27,
-        "advances": 21,
-        "declines": 6,
+        "stocks_count": 17,
+        "advances": 12,
+        "declines": 5,
         "leaders": [
-          "LATENTVIEW",
-          "TCS"
+          "TORNTPOWER",
+          "ADANIPOWER"
         ]
       },
       {
         "sector": "Consumer Services",
         "display_name": "Consumer Services",
         "avg_change_pct": 1.3,
-        "flow_score": 0.85,
+        "flow_score": 1.1,
         "delivery_turnover_cr": 1677.5,
-        "delivery_spike_pct": -34.3,
+        "delivery_spike_pct": -15.0,
         "avg_delivery_pct": 47.8,
         "bias": "MILD_INFLOW",
         "bias_display": "Selective Inflow",
@@ -311,48 +293,30 @@
         ]
       },
       {
-        "sector": "Automobile and Auto Components",
-        "display_name": "Auto & Mobility",
-        "avg_change_pct": 0.87,
-        "flow_score": 0.76,
-        "delivery_turnover_cr": 2214.3,
-        "delivery_spike_pct": -12.5,
-        "avg_delivery_pct": 42.1,
+        "sector": "Information Technology",
+        "display_name": "IT & Tech",
+        "avg_change_pct": 1.09,
+        "flow_score": 1.08,
+        "delivery_turnover_cr": 1529.9,
+        "delivery_spike_pct": -1.2,
+        "avg_delivery_pct": 44.8,
         "bias": "MILD_INFLOW",
         "bias_display": "Selective Inflow",
-        "stocks_count": 38,
-        "advances": 28,
-        "declines": 9,
+        "stocks_count": 27,
+        "advances": 21,
+        "declines": 6,
         "leaders": [
-          "BAJAJ-AUTO",
-          "RKFORGE"
-        ]
-      },
-      {
-        "sector": "Construction",
-        "display_name": "Construction",
-        "avg_change_pct": 1.07,
-        "flow_score": 0.73,
-        "delivery_turnover_cr": 358.0,
-        "delivery_spike_pct": -32.4,
-        "avg_delivery_pct": 44.0,
-        "bias": "MILD_INFLOW",
-        "bias_display": "Selective Inflow",
-        "stocks_count": 13,
-        "advances": 11,
-        "declines": 2,
-        "leaders": [
-          "CEMPRO",
-          "KEC"
+          "LATENTVIEW",
+          "TCS"
         ]
       },
       {
         "sector": "Financial Services",
         "display_name": "Banking & Fin",
         "avg_change_pct": 0.99,
-        "flow_score": 0.71,
+        "flow_score": 0.85,
         "delivery_turnover_cr": 7420.1,
-        "delivery_spike_pct": -28.4,
+        "delivery_spike_pct": -14.0,
         "avg_delivery_pct": 46.4,
         "bias": "MILD_INFLOW",
         "bias_display": "Selective Inflow",
@@ -365,30 +329,48 @@
         ]
       },
       {
-        "sector": "Diversified",
-        "display_name": "Diversified",
-        "avg_change_pct": 0.83,
-        "flow_score": 0.61,
-        "delivery_turnover_cr": 8.0,
-        "delivery_spike_pct": -26.4,
-        "avg_delivery_pct": 46.3,
+        "sector": "Construction",
+        "display_name": "Construction",
+        "avg_change_pct": 1.07,
+        "flow_score": 0.81,
+        "delivery_turnover_cr": 358.0,
+        "delivery_spike_pct": -24.9,
+        "avg_delivery_pct": 44.0,
         "bias": "MILD_INFLOW",
         "bias_display": "Selective Inflow",
-        "stocks_count": 3,
-        "advances": 3,
-        "declines": 0,
+        "stocks_count": 13,
+        "advances": 11,
+        "declines": 2,
         "leaders": [
-          "3MINDIA",
-          "DCMSHRIRAM"
+          "CEMPRO",
+          "KEC"
+        ]
+      },
+      {
+        "sector": "Automobile and Auto Components",
+        "display_name": "Auto & Mobility",
+        "avg_change_pct": 0.87,
+        "flow_score": 0.81,
+        "delivery_turnover_cr": 2214.3,
+        "delivery_spike_pct": -7.0,
+        "avg_delivery_pct": 42.1,
+        "bias": "MILD_INFLOW",
+        "bias_display": "Selective Inflow",
+        "stocks_count": 38,
+        "advances": 28,
+        "declines": 9,
+        "leaders": [
+          "BAJAJ-AUTO",
+          "RKFORGE"
         ]
       },
       {
         "sector": "Telecommunication",
         "display_name": "Telecom",
         "avg_change_pct": 0.97,
-        "flow_score": 0.6,
+        "flow_score": 0.77,
         "delivery_turnover_cr": 710.7,
-        "delivery_spike_pct": -37.9,
+        "delivery_spike_pct": -21.0,
         "avg_delivery_pct": 42.8,
         "bias": "MILD_INFLOW",
         "bias_display": "Selective Inflow",
@@ -401,12 +383,30 @@
         ]
       },
       {
+        "sector": "Diversified",
+        "display_name": "Diversified",
+        "avg_change_pct": 0.83,
+        "flow_score": 0.69,
+        "delivery_turnover_cr": 8.0,
+        "delivery_spike_pct": -17.5,
+        "avg_delivery_pct": 46.3,
+        "bias": "MILD_INFLOW",
+        "bias_display": "Selective Inflow",
+        "stocks_count": 3,
+        "advances": 3,
+        "declines": 0,
+        "leaders": [
+          "3MINDIA",
+          "DCMSHRIRAM"
+        ]
+      },
+      {
         "sector": "Chemicals",
         "display_name": "Chemicals",
         "avg_change_pct": 0.65,
-        "flow_score": 0.59,
+        "flow_score": 0.65,
         "delivery_turnover_cr": 553.7,
-        "delivery_spike_pct": -8.7,
+        "delivery_spike_pct": 0.7,
         "avg_delivery_pct": 44.2,
         "bias": "MILD_INFLOW",
         "bias_display": "Selective Inflow",
@@ -419,30 +419,12 @@
         ]
       },
       {
-        "sector": "Oil Gas & Consumable Fuels",
-        "display_name": "Oil & Gas",
-        "avg_change_pct": 0.76,
-        "flow_score": 0.48,
-        "delivery_turnover_cr": 990.4,
-        "delivery_spike_pct": -36.4,
-        "avg_delivery_pct": 46.6,
-        "bias": "MILD_INFLOW",
-        "bias_display": "Selective Inflow",
-        "stocks_count": 17,
-        "advances": 13,
-        "declines": 4,
-        "leaders": [
-          "MGL",
-          "ATGL"
-        ]
-      },
-      {
         "sector": "Services",
         "display_name": "Services",
         "avg_change_pct": 0.86,
-        "flow_score": 0.47,
+        "flow_score": 0.53,
         "delivery_turnover_cr": 482.8,
-        "delivery_spike_pct": -45.6,
+        "delivery_spike_pct": -38.7,
         "avg_delivery_pct": 45.3,
         "bias": "MILD_INFLOW",
         "bias_display": "Selective Inflow",
@@ -455,30 +437,30 @@
         ]
       },
       {
-        "sector": "Textiles",
-        "display_name": "Textiles",
-        "avg_change_pct": 0.36,
-        "flow_score": 0.38,
-        "delivery_turnover_cr": 95.5,
-        "delivery_spike_pct": 5.4,
+        "sector": "Oil Gas & Consumable Fuels",
+        "display_name": "Oil & Gas",
+        "avg_change_pct": 0.76,
+        "flow_score": 0.53,
+        "delivery_turnover_cr": 990.4,
+        "delivery_spike_pct": -29.7,
         "avg_delivery_pct": 46.6,
         "bias": "MILD_INFLOW",
         "bias_display": "Selective Inflow",
-        "stocks_count": 5,
-        "advances": 3,
-        "declines": 2,
+        "stocks_count": 17,
+        "advances": 13,
+        "declines": 4,
         "leaders": [
-          "VTL",
-          "KPRMILL"
+          "MGL",
+          "ATGL"
         ]
       },
       {
         "sector": "Healthcare",
         "display_name": "Healthcare & Pharma",
         "avg_change_pct": 0.48,
-        "flow_score": 0.37,
+        "flow_score": 0.42,
         "delivery_turnover_cr": 2945.3,
-        "delivery_spike_pct": -22.1,
+        "delivery_spike_pct": -11.7,
         "avg_delivery_pct": 52.7,
         "bias": "MILD_INFLOW",
         "bias_display": "Selective Inflow",
@@ -494,9 +476,9 @@
         "sector": "Media Entertainment & Publication",
         "display_name": "Media",
         "avg_change_pct": 0.67,
-        "flow_score": 0.37,
+        "flow_score": 0.4,
         "delivery_turnover_cr": 66.5,
-        "delivery_spike_pct": -44.6,
+        "delivery_spike_pct": -39.9,
         "avg_delivery_pct": 32.8,
         "bias": "MILD_INFLOW",
         "bias_display": "Selective Inflow",
@@ -509,12 +491,30 @@
         ]
       },
       {
+        "sector": "Textiles",
+        "display_name": "Textiles",
+        "avg_change_pct": 0.36,
+        "flow_score": 0.39,
+        "delivery_turnover_cr": 95.5,
+        "delivery_spike_pct": 8.8,
+        "avg_delivery_pct": 46.6,
+        "bias": "MILD_INFLOW",
+        "bias_display": "Selective Inflow",
+        "stocks_count": 5,
+        "advances": 3,
+        "declines": 2,
+        "leaders": [
+          "VTL",
+          "KPRMILL"
+        ]
+      },
+      {
         "sector": "Consumer Durables",
         "display_name": "Consumer Durables",
         "avg_change_pct": 0.03,
         "flow_score": 0.02,
         "delivery_turnover_cr": 607.0,
-        "delivery_spike_pct": -40.5,
+        "delivery_spike_pct": -33.9,
         "avg_delivery_pct": 37.8,
         "bias": "MILD_INFLOW",
         "bias_display": "Selective Inflow",
@@ -530,9 +530,9 @@
         "sector": "Construction Materials",
         "display_name": "Cement & Materials",
         "avg_change_pct": -0.14,
-        "flow_score": -0.15,
+        "flow_score": -0.16,
         "delivery_turnover_cr": 486.9,
-        "delivery_spike_pct": 9.0,
+        "delivery_spike_pct": 15.2,
         "avg_delivery_pct": 50.0,
         "bias": "MILD_OUTFLOW",
         "bias_display": "Selective Outflow",
